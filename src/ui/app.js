@@ -151,6 +151,7 @@ let dragFrom = null
 let ignoreClickUntil = 0
 let tickCount = 0
 let boardFocus = null
+let boardOrientation = 'white'
 
 function $(id) {
   return document.getElementById(id)
@@ -178,10 +179,6 @@ function displayFen() {
 
 function sideToMove() {
   return new Chess(displayFen()).turn()
-}
-
-function currentOrientation() {
-  return resolvedOrientation(sideToMove(), state.orientation)
 }
 
 function persist() {
@@ -219,6 +216,9 @@ function openExercise(num, { keepOrientation = false } = {}) {
   exercise = next
   state.current = { num: next.num }
   if (!keepOrientation && state.orientation !== 'auto' && sideChanged) state.orientation = 'auto'
+  // Auto-orientation is resolved once, from the starting FEN, and pinned for the
+  // whole line: later positions must not flip the board mid-exercise (AC-7).
+  boardOrientation = resolvedOrientation(new Chess(next.fen).turn(), state.orientation)
 
   entry = state.exercises[String(next.num)] ?? (state.exercises[String(next.num)] = createExerciseEntry())
   if (!entry.open && !entry.solvedInCycle) entry.open = { moves: [], elapsedMs: 0 }
@@ -289,7 +289,7 @@ function renderStage() {
   renderBoard(els.board, {
     fen,
     sideToMove: side,
-    orientation: resolvedOrientation(side, state.orientation),
+    orientation: boardOrientation,
     selected,
     targets,
     hint,
@@ -620,7 +620,8 @@ function goPrev() {
 
 function flip() {
   if (!exercise) return
-  state.orientation = currentOrientation() === 'white' ? 'black' : 'white'
+  boardOrientation = boardOrientation === 'white' ? 'black' : 'white'
+  state.orientation = boardOrientation
   persist()
   renderStage()
 }
