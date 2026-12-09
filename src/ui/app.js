@@ -270,6 +270,7 @@ function renderHeader() {
   els.stat_solved.textContent = `${stats.solved} / ${stats.total}`
   els.stat_accuracy.textContent = stats.solved === 0 ? '—' : `${stats.accuracy}%`
   els.stat_errors.textContent = String(entry.errors)
+  els.stat_errors.classList.toggle('is-alert', entry.errors > 0)
   els.quota.textContent = `Today: exercises ${quota.start}–${quota.end} of cycle ${quota.cycle}`
   updateTimeLabel()
 }
