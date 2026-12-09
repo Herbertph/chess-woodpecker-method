@@ -13,7 +13,7 @@ import {
   status,
 } from './helpers.js'
 
-test('AC-12: advancing after exercise 222 closes the cycle and starts the next one', async ({
+test('TC-13 (AC-12): advancing after exercise 222 closes the cycle and starts the next one', async ({
   page,
 }) => {
   await gotoTrainer(page)
@@ -36,7 +36,7 @@ test('AC-12: advancing after exercise 222 closes the cycle and starts the next o
   expect(Object.values(state.exercises).some((entry) => entry.solvedInCycle)).toBe(false)
 })
 
-test('AC-14: jump opens a valid exercise and rejects out-of-range input', async ({ page }) => {
+test('TC-15 (AC-14): jump opens a valid exercise and rejects out-of-range input', async ({ page }) => {
   await gotoTrainer(page)
   await jumpTo(page, 100)
   expect((await readState(page)).current.num).toBe(100)
@@ -61,7 +61,7 @@ test('AC-14: jump opens a valid exercise and rejects out-of-range input', async 
   await expect(square(page, 'h2')).toHaveAttribute('data-piece', 'wK')
 })
 
-test('AC-15: the flip is remembered across reloads and auto-orientation wins on a new side', async ({
+test('TC-17 (AC-15): the flip is remembered across reloads and auto-orientation wins on a new side', async ({
   page,
 }) => {
   await gotoTrainer(page)
@@ -82,5 +82,40 @@ test('AC-15: the flip is remembered across reloads and auto-orientation wins on 
 
   await page.reload()
   await expect(board(page)).toHaveAttribute('data-orientation', 'white')
+})
+
+test('TC-16 (AC-14): jump accepts the boundaries and rejects fractional, huge and text input', async ({
+  page,
+}) => {
+  await gotoTrainer(page)
+
+  await jumpTo(page, 222)
+  expect((await readState(page)).current.num).toBe(222)
+  await jumpTo(page, 1)
+  expect((await readState(page)).current.num).toBe(1)
+
+  const input = page.getByLabel('Go to exercise')
+  const go = page.getByRole('button', { name: 'Go', exact: true })
+  const invalidMessage = 'Enter a whole number from 1 to 222.'
+
+  for (const value of ['1.5', '99999999']) {
+    await input.fill(value)
+    await go.click()
+    await expect(page.locator('#jump-error')).toHaveText(invalidMessage)
+    await expect(exerciseNum(page)).toHaveText('1')
+  }
+
+  // input[type=number] drops letters, so this submits an empty value
+  await input.fill('')
+  await input.pressSequentially('abc')
+  await go.click()
+  await expect(page.locator('#jump-error')).toHaveText(invalidMessage)
+  await expect(exerciseNum(page)).toHaveText('1')
+  expect((await readState(page)).current.num).toBe(1)
+})
+
+test('TC-25 (FR-5): the header shows the daily quota guidance', async ({ page }) => {
+  await gotoTrainer(page)
+  await expect(page.locator('#quota')).toHaveText('Today: exercises 1–8 of cycle 1')
 })
 

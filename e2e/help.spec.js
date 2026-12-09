@@ -15,7 +15,7 @@ import {
   status,
 } from './helpers.js'
 
-test('AC-5: exercise 11 offers only the book-error note and Mark as read', async ({ page }) => {
+test('TC-5 (AC-5): exercise 11 offers only the book-error note and Mark as read', async ({ page }) => {
   await gotoTrainer(page)
   await jumpTo(page, 11)
 
@@ -37,7 +37,7 @@ test('AC-5: exercise 11 offers only the book-error note and Mark as read', async
   await expect(exerciseNum(page)).toHaveText('12')
 })
 
-test('AC-8: hint reveals only the next move and marks the exercise not clean', async ({ page }) => {
+test('TC-9 (AC-8): hint reveals only the next move and marks the exercise not clean', async ({ page }) => {
   await gotoTrainer(page)
   await page.getByRole('button', { name: 'Hint' }).click()
 
@@ -58,7 +58,7 @@ test('AC-8: hint reveals only the next move and marks the exercise not clean', a
   expect(state.exercises['1'].solvedClean).toBe(false)
 })
 
-test('AC-9: solution playback finishes the line and marks it solved with help', async ({
+test('TC-10 (AC-9): solution playback finishes the line and marks it solved with help', async ({
   page,
 }) => {
   await gotoTrainer(page)

@@ -15,9 +15,10 @@ import {
   statErrors,
   statSolved,
   status,
+  STORAGE_KEY,
 } from './helpers.js'
 
-test('AC-1: restores the session on the next unsolved exercise', async ({ page }) => {
+test('TC-1 (AC-1): restores the session on the next unsolved exercise', async ({ page }) => {
   await gotoTrainer(page)
   await playExerciseOneLine(page)
   await expect(statSolved(page)).toHaveText('1 / 222')
@@ -31,7 +32,7 @@ test('AC-1: restores the session on the next unsolved exercise', async ({ page }
   expect(state.current.num).toBe(2)
 })
 
-test('AC-2: cycle progress survives a reload', async ({ page }) => {
+test('TC-2 (AC-2): cycle progress survives a reload', async ({ page }) => {
   const solved = [1, 2, 3, 4, 5, 6, 7, 8]
   await seedAndOpen(page, seedState({ current: 8, solved }))
 
@@ -43,7 +44,7 @@ test('AC-2: cycle progress survives a reload', async ({ page }) => {
   await expect(exerciseNum(page)).toHaveText('9')
 })
 
-test('AC-10: mid-sequence reload keeps moves, errors and elapsed time', async ({ page }) => {
+test('TC-11 (AC-10): mid-sequence reload keeps moves, errors and elapsed time', async ({ page }) => {
   await gotoTrainer(page)
   await playMove(page, 'h8', 'h2')
   await expect(status(page)).toContainText('Black to move')
@@ -71,4 +72,23 @@ test('AC-10: mid-sequence reload keeps moves, errors and elapsed time', async ({
   await expect(statErrors(page)).toHaveText('1')
   await expect(page.locator('#stat-time')).not.toHaveText('0:00')
   await expect(square(page, 'h2')).toHaveAttribute('data-piece', 'wK')
+})
+
+test('TC-22 (AC-1): malformed stored state starts a clean session', async ({ page }) => {
+  await page.addInitScript(
+    ([key, value]) => localStorage.setItem(key, value),
+    [STORAGE_KEY, '{"version":99,"current":'],
+  )
+  await page.goto('/')
+  await expect(page.locator('#board [data-square]')).toHaveCount(64)
+  await expect(exerciseNum(page)).toHaveText('1')
+  await expect(statSolved(page)).toHaveText('0 / 222')
+
+  const state = await readState(page)
+  expect(state.version).toBe(1)
+  expect(state.current.num).toBe(1)
+
+  // the recovered app must still be playable
+  await playMove(page, 'a8', 'a7')
+  await expect(statErrors(page)).toHaveText('1')
 })

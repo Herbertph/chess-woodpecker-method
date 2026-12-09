@@ -30,7 +30,7 @@ async function clearProgress(page) {
   await expect(statSolved(page)).toHaveText('0 / 222')
 }
 
-test('AC-6: backup download and restore from file and from base64 code round-trip', async ({
+test('TC-6 (AC-6): backup download and restore from file and from base64 code round-trip', async ({
   page,
 }) => {
   await gotoTrainer(page)
@@ -75,7 +75,7 @@ test('AC-6: backup download and restore from file and from base64 code round-tri
   expect(state.exercises['1'].solvedClean).toBe(true)
 })
 
-test('AC-13: corrupt file or invalid base64 leaves progress untouched', async ({ page }) => {
+test('TC-14 (AC-13): corrupt file or invalid base64 leaves progress untouched', async ({ page }) => {
   await gotoTrainer(page)
   await playMove(page, 'a8', 'a7')
   await expect(statErrors(page)).toHaveText('1')
@@ -103,4 +103,69 @@ test('AC-13: corrupt file or invalid base64 leaves progress untouched', async ({
 
   await page.getByRole('button', { name: 'Close settings' }).click()
   await expect(statErrors(page)).toHaveText('1')
+})
+
+test('TC-27 (AC-6): cancelling the clear-progress confirmation keeps the data', async ({
+  page,
+}) => {
+  await gotoTrainer(page)
+  await playExerciseOneLine(page)
+  await expect(statSolved(page)).toHaveText('1 / 222')
+
+  await openSettings(page)
+  await page.getByRole('button', { name: 'Clear progress' }).click()
+  await expect(page.locator('#clear-confirm')).toBeVisible()
+  await expect(page.getByRole('button', { name: 'Yes, clear progress' })).toBeVisible()
+
+  await page.getByRole('button', { name: 'Cancel' }).click()
+  await expect(page.locator('#clear-confirm')).toBeHidden()
+  await page.getByRole('button', { name: 'Close settings' }).click()
+
+  await expect(statSolved(page)).toHaveText('1 / 222')
+  const state = await readState(page)
+  expect(state.exercises['1'].solvedInCycle).toBe(true)
+})
+
+test('TC-29 (AC-13): a shape-valid backup with an illegal in-progress move is rejected', async ({
+  page,
+}) => {
+  await gotoTrainer(page)
+  await playMove(page, 'a8', 'a7')
+  await expect(statErrors(page)).toHaveText('1')
+  const before = await readState(page)
+
+  const badState = {
+    version: 1,
+    cycle: { current: 1, startedAt: '2026-12-09T10:00:00.000Z' },
+    exercises: {
+      '1': {
+        solvedInCycle: false,
+        solvedClean: false,
+        usedHint: false,
+        usedSolution: false,
+        errors: 0,
+        timeMs: 0,
+        open: { moves: ['a1a8'], elapsedMs: 0 },
+      },
+    },
+    history: [],
+    current: { num: 1 },
+    orientation: 'auto',
+  }
+  const badPath = test.info().outputPath('illegal-open-move.json')
+  writeFileSync(
+    badPath,
+    JSON.stringify({ app: 'woodpecker-trainer', version: 1, state: badState }),
+    'utf8',
+  )
+
+  const pageErrors = []
+  page.on('pageerror', (error) => pageErrors.push(error.message))
+
+  await openSettings(page)
+  await page.locator('#restore-file').setInputFiles(badPath)
+
+  await expect(page.locator('#restore-message')).not.toHaveText('')
+  expect(pageErrors).toEqual([])
+  expect(await readState(page)).toEqual(before)
 })
