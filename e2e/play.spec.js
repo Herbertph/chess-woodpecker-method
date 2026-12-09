@@ -72,6 +72,40 @@ test('TC-7 (AC-7): the board shows the exact FEN and is oriented to the side to 
   await expect(exerciseNum(page)).toHaveText('2')
 })
 
+test('TC-31 (AC-7): orientation stays pinned to the exercise start through every ply', async ({
+  page,
+}) => {
+  await gotoTrainer(page)
+  await expect(board(page)).toHaveAttribute('data-orientation', 'black')
+
+  await page.evaluate(() => {
+    const target = document.getElementById('board')
+    let last = target.dataset.orientation
+    window.__orientationChanges = []
+    window.__orientationObserver = new MutationObserver(() => {
+      const current = target.dataset.orientation
+      if (current !== last) {
+        window.__orientationChanges.push(current)
+        last = current
+      }
+    })
+    window.__orientationObserver.observe(target, {
+      attributes: true,
+      attributeFilter: ['data-orientation'],
+    })
+  })
+
+  await playExerciseOneLine(page)
+  await expect(feedback(page)).toHaveText('Solved. Checkmate.')
+  await expect(board(page)).toHaveAttribute('data-orientation', 'black')
+
+  const changes = await page.evaluate(() => {
+    window.__orientationObserver.disconnect()
+    return window.__orientationChanges
+  })
+  expect(changes).toEqual([])
+})
+
 test('TC-12 (AC-11): illegal input moves nothing and does not count as an error', async ({ page }) => {
   await gotoTrainer(page)
   // b7 pawn is blocked by its own bishop on b6

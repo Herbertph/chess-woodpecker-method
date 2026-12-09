@@ -13,7 +13,7 @@ Branch: `feature/mvp-woodpecker-trainer`
 | AC-4 Full solution + mate | TC-4 |
 | AC-5 Exercise 11 special case | TC-5 |
 | AC-6 Backup and restore | TC-6, TC-27, TC-30 |
-| AC-7 Correct rendering | TC-7, TC-8, TC-20, TC-23, TC-24 |
+| AC-7 Correct rendering | TC-7, TC-8, TC-20, TC-23, TC-24, TC-31 |
 | AC-8 Hint | TC-9 |
 | AC-9 Solution playback | TC-10 |
 | AC-10 Mid-sequence restore | TC-11 |
@@ -430,6 +430,20 @@ Branch: `feature/mvp-woodpecker-trainer`
 - **Automated by:** `e2e/backup.spec.js` › `TC-30 (AC-6): a mid-sequence backup restores the played moves and the error count`
 - **Status:** Pass
 
+### TC-31: Orientation stays pinned to the exercise start through every ply
+- **Acceptance criterion:** AC-7 (also protects AC-15)
+- **Priority:** high
+- **Type:** functional / regression
+- **Preconditions:** clean storage, exercise 1 (black to move, auto-oriented black)
+- **Test data:** full line `Rxh2`, `Kxh2`, `Rh8#`; `MutationObserver` on `#board[data-orientation]`
+- **Steps:**
+  1. Record the initial orientation and observe changes on the board element.
+  2. Play the whole line, including the automatic reply.
+  3. Read the final orientation and the recorded changes.
+- **Expected result:** the board never changes orientation during the exercise; it ends `data-orientation="black"` and the recorded change list is empty. (Issue #6: the board used to flip to `white` after every correct move.)
+- **Automated by:** `e2e/play.spec.js` › `TC-31 (AC-7): orientation stays pinned to the exercise start through every ply`
+- **Status:** Pass (retested in `cf4c68b`; #6 verified fixed)
+
 ---
 
 ## Not covered
@@ -440,3 +454,4 @@ Branch: `feature/mvp-woodpecker-trainer`
 - **Promotion with a non-queen piece:** TC-28 covers the picker and the queen path for exercise 90; under-promotion (rook, bishop, knight) is not exercised end to end because it is not part of the solution and only produces a counted wrong move.
 - **Settings dialog touch targets:** TC-24 measures the main screen; the dialog controls (file picker, code textareas) are measured at WCAG AA (≥24 px) but not at the stricter 44 px target.
 - **Full-length `open.moves` with `solvedInCycle: false`:** a crafted backup whose open move list is the complete solution is still accepted and leaves the exercise impossible to finish; tracked as the minor issue #3. The acceptance suite does not automate this state because it is outside the ACs.
+- **Manual orientation across a cycle rollover:** a manual flip on the last exercise of a cycle can survive into the next cycle's first exercise; tracked as the minor issue #7. TC-17 covers the normal "open another exercise with the other side" path, not the rollover path.
