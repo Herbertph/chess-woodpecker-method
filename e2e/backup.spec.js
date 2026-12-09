@@ -8,8 +8,10 @@ import {
   playExerciseOneLine,
   playMove,
   readState,
+  square,
   statErrors,
   statSolved,
+  status,
 } from './helpers.js'
 
 const RESTORED_STATE_KEYS = ['version', 'cycle', 'current', 'exercises']
@@ -168,4 +170,31 @@ test('TC-29 (AC-13): a shape-valid backup with an illegal in-progress move is re
   await expect(page.locator('#restore-message')).not.toHaveText('')
   expect(pageErrors).toEqual([])
   expect(await readState(page)).toEqual(before)
+})
+
+test('TC-30 (AC-6): a mid-sequence backup restores the played moves and the error count', async ({
+  page,
+}) => {
+  await gotoTrainer(page)
+  await playMove(page, 'h8', 'h2')
+  await expect(status(page)).toContainText('Black to move')
+  await playMove(page, 'a8', 'a7')
+  await expect(statErrors(page)).toHaveText('1')
+
+  await openSettings(page)
+  const backup = await downloadBackup(page)
+  await clearProgress(page)
+
+  await openSettings(page)
+  await page.locator('#restore-file').setInputFiles(backup.path)
+  await expect(page.locator('#settings')).toBeHidden()
+
+  await expect(status(page)).toContainText('Black to move')
+  await expect(square(page, 'h2')).toHaveAttribute('data-piece', 'wK')
+  await expect(page.locator('#move-list')).toContainText('Rxh2+')
+  await expect(statErrors(page)).toHaveText('1')
+
+  const state = await readState(page)
+  expect(state.exercises['1'].open.moves).toEqual(['h8h2', 'h1h2'])
+  expect(state.exercises['1'].errors).toBe(1)
 })

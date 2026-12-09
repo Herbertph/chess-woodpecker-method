@@ -12,7 +12,7 @@ Branch: `feature/mvp-woodpecker-trainer`
 | AC-3 Wrong move rejected | TC-3, TC-21 |
 | AC-4 Full solution + mate | TC-4 |
 | AC-5 Exercise 11 special case | TC-5 |
-| AC-6 Backup and restore | TC-6, TC-29 |
+| AC-6 Backup and restore | TC-6, TC-27, TC-30 |
 | AC-7 Correct rendering | TC-7, TC-8, TC-20, TC-23, TC-24 |
 | AC-8 Hint | TC-9 |
 | AC-9 Solution playback | TC-10 |
@@ -414,7 +414,21 @@ Branch: `feature/mvp-woodpecker-trainer`
   3. Reload the app.
 - **Expected result:** the import is rejected with a clear message, nothing is overwritten, no page error is thrown, and the board still renders after the reload.
 - **Automated by:** `e2e/backup.spec.js` › `TC-29 (AC-13): a shape-valid backup with an illegal in-progress move is rejected`
-- **Status:** Fail (#1)
+- **Status:** Pass (retested in `ee06ad8`; #1 verified fixed)
+
+### TC-30: A mid-sequence backup restores the played moves and the error count
+- **Acceptance criterion:** AC-6
+- **Priority:** high
+- **Type:** functional / regression
+- **Preconditions:** clean storage, exercise 1 with `Rxh2 Kxh2` played and one wrong move recorded
+- **Test data:** backup downloaded mid-sequence, progress cleared, then restored
+- **Steps:**
+  1. Play `h8h2`, wait for the reply, play the wrong move `a8a7`.
+  2. Download the backup and clear progress.
+  3. Restore the backup file.
+- **Expected result:** the board is back on the position after `Rxh2 Kxh2` with black to move, the move list shows `Rxh2+`, the error count is 1, and `open.moves` is `["h8h2","h1h2"]` (the prefix the new validation must keep accepting).
+- **Automated by:** `e2e/backup.spec.js` › `TC-30 (AC-6): a mid-sequence backup restores the played moves and the error count`
+- **Status:** Pass
 
 ---
 
@@ -425,3 +439,4 @@ Branch: `feature/mvp-woodpecker-trainer`
 - **Solving all 222 exercises manually:** the dataset safety net (`tests/exercises.test.js`) validates every FEN and UCI line; the UI is exercised on a representative exercise (1), a mate line (2 via jump) and the special case (11).
 - **Promotion with a non-queen piece:** TC-28 covers the picker and the queen path for exercise 90; under-promotion (rook, bishop, knight) is not exercised end to end because it is not part of the solution and only produces a counted wrong move.
 - **Settings dialog touch targets:** TC-24 measures the main screen; the dialog controls (file picker, code textareas) are measured at WCAG AA (≥24 px) but not at the stricter 44 px target.
+- **Full-length `open.moves` with `solvedInCycle: false`:** a crafted backup whose open move list is the complete solution is still accepted and leaves the exercise impossible to finish; tracked as the minor issue #3. The acceptance suite does not automate this state because it is outside the ACs.
