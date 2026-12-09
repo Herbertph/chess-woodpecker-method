@@ -1,0 +1,106 @@
+import { readFileSync, writeFileSync } from 'node:fs'
+import { expect, test } from '@playwright/test'
+import {
+  exerciseNum,
+  feedback,
+  gotoTrainer,
+  openSettings,
+  playExerciseOneLine,
+  playMove,
+  readState,
+  statErrors,
+  statSolved,
+} from './helpers.js'
+
+const RESTORED_STATE_KEYS = ['version', 'cycle', 'current', 'exercises']
+
+async function downloadBackup(page) {
+  const [download] = await Promise.all([
+    page.waitForEvent('download'),
+    page.getByRole('button', { name: 'Download backup' }).click(),
+  ])
+  const path = test.info().outputPath('woodpecker-backup.json')
+  await download.saveAs(path)
+  return { path, text: readFileSync(path, 'utf8') }
+}
+
+async function clearProgress(page) {
+  await page.getByRole('button', { name: 'Clear progress' }).click()
+  await page.getByRole('button', { name: 'Yes, clear progress' }).click()
+  await expect(statSolved(page)).toHaveText('0 / 222')
+}
+
+test('AC-6: backup download and restore from file and from base64 code round-trip', async ({
+  page,
+}) => {
+  await gotoTrainer(page)
+  await playExerciseOneLine(page)
+  await expect(statSolved(page)).toHaveText('1 / 222')
+
+  await openSettings(page)
+  const backup = await downloadBackup(page)
+  const payload = JSON.parse(backup.text)
+  expect(payload.app).toBe('woodpecker-trainer')
+  expect(payload.state.exercises['1'].solvedInCycle).toBe(true)
+
+  await page.getByRole('button', { name: 'Create backup code' }).click()
+  const code = await page.locator('#backup-code').inputValue()
+  expect(code.length).toBeGreaterThan(100)
+  await page.getByRole('button', { name: 'Close settings' }).click()
+
+  await openSettings(page)
+  await clearProgress(page)
+  await expect(exerciseNum(page)).toHaveText('1')
+  await expect(statSolved(page)).toHaveText('0 / 222')
+
+  // restore from the downloaded file
+  await openSettings(page)
+  await page.locator('#restore-file').setInputFiles(backup.path)
+  await expect(page.locator('#settings')).toBeHidden()
+  await expect(statSolved(page)).toHaveText('1 / 222')
+  await expect(feedback(page)).toHaveText('Progress restored.')
+  let state = await readState(page)
+  for (const key of RESTORED_STATE_KEYS) expect(state[key]).toEqual(payload.state[key])
+
+  // restore from the base64 code
+  await openSettings(page)
+  await clearProgress(page)
+  await openSettings(page)
+  await page.locator('#restore-code').fill(code)
+  await page.getByRole('button', { name: 'Restore from code' }).click()
+  await expect(page.locator('#settings')).toBeHidden()
+  await expect(statSolved(page)).toHaveText('1 / 222')
+  state = await readState(page)
+  for (const key of RESTORED_STATE_KEYS) expect(state[key]).toEqual(payload.state[key])
+  expect(state.exercises['1'].solvedClean).toBe(true)
+})
+
+test('AC-13: corrupt file or invalid base64 leaves progress untouched', async ({ page }) => {
+  await gotoTrainer(page)
+  await playMove(page, 'a8', 'a7')
+  await expect(statErrors(page)).toHaveText('1')
+
+  const before = await readState(page)
+
+  const corruptPath = test.info().outputPath('corrupt.json')
+  writeFileSync(corruptPath, '{not valid json', 'utf8')
+  const wrongShapePath = test.info().outputPath('wrong-shape.json')
+  writeFileSync(wrongShapePath, JSON.stringify({ version: 1, current: { num: 999 } }), 'utf8')
+
+  await openSettings(page)
+  await page.locator('#restore-file').setInputFiles(corruptPath)
+  await expect(page.locator('#restore-message')).toHaveText(/not a valid backup/i)
+  expect(await readState(page)).toEqual(before)
+
+  await page.locator('#restore-file').setInputFiles(wrongShapePath)
+  await expect(page.locator('#restore-message')).toHaveText(/woodpecker trainer backup/i)
+  expect(await readState(page)).toEqual(before)
+
+  await page.locator('#restore-code').fill('!!!not base64!!!')
+  await page.getByRole('button', { name: 'Restore from code' }).click()
+  await expect(page.locator('#restore-message')).toHaveText(/not valid base64/i)
+  expect(await readState(page)).toEqual(before)
+
+  await page.getByRole('button', { name: 'Close settings' }).click()
+  await expect(statErrors(page)).toHaveText('1')
+})
