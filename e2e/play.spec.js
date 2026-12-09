@@ -72,7 +72,7 @@ test('TC-7 (AC-7): the board shows the exact FEN and is oriented to the side to 
   await expect(exerciseNum(page)).toHaveText('2')
 })
 
-test('AC-7: orientation stays pinned to the exercise start through every ply', async ({
+test('TC-31 (AC-7): orientation stays pinned to the exercise start through every ply', async ({
   page,
 }) => {
   await gotoTrainer(page)
