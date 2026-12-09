@@ -1,0 +1,4322 @@
+[
+ {
+  "num": 1,
+  "title": "Carl Hamppe \u2013 Wilhelm Steinitz, Vienna 1860",
+  "fen": "r6r/1pp3k1/1b6/p2P1p2/P1N1pn2/2P2PP1/BP5P/4RR1K b - - 0 1",
+  "side": "b",
+  "san": [
+   "Rxh2",
+   "Kxh2",
+   "Rh8"
+  ],
+  "uci": [
+   "h8h2",
+   "h1h2",
+   "a8h8"
+  ],
+  "mate": true,
+  "note": ""
+ },
+ {
+  "num": 2,
+  "title": "Wilhelm Steinitz \u2013 J. Wilson, London 1862",
+  "fen": "rnb3kr/ppp4p/3b3B/3Pp2n/2BP4/3K1Rp1/PPP3q1/RN1Q4 w - - 0 1",
+  "side": "w",
+  "san": [
+   "Rf8",
+   "Bxf8",
+   "d6",
+   "Be6",
+   "Bxe6"
+  ],
+  "uci": [
+   "f3f8",
+   "d6f8",
+   "d5d6",
+   "c8e6",
+   "c4e6"
+  ],
+  "mate": true,
+  "note": ""
+ },
+ {
+  "num": 3,
+  "title": "Wilhelm Steinitz \u2013 Serafino Dubois, London (6) 1862",
+  "fen": "r2q1rk1/pppb1ppp/3b4/4p1P1/4Pn2/2N1B2P/PPPQBP2/2KR3R w - - 0 1",
+  "side": "w",
+  "san": [
+   "Bxf4",
+   "exf4",
+   "e5"
+  ],
+  "uci": [
+   "e3f4",
+   "e5f4",
+   "e4e5"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 4,
+  "title": "Valentine Green \u2013 Wilhelm Steinitz, London 1864",
+  "fen": "2kr4/1pp4p/1p1r4/5Pp1/1P2q3/2P1R2P/P3KP2/1Q1R4 b - - 0 1",
+  "side": "b",
+  "san": [
+   "Rd2"
+  ],
+  "uci": [
+   "d6d2"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 5,
+  "title": "Wilhelm Steinitz \u2013 George Barry, Dublin (simul) 1865",
+  "fen": "rn1qk2r/ppp2ppp/5n2/2b1p3/2B1P1b1/3P1N2/PPP3PP/RNBQK2R w - - 0 1",
+  "side": "w",
+  "san": [
+   "Bxf7",
+   "Kxf7",
+   "Nxe5"
+  ],
+  "uci": [
+   "c4f7",
+   "e8f7",
+   "f3e5"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 6,
+  "title": "George Fraser \u2013 Wilhelm Steinitz, Dundee 1867",
+  "fen": "r2k3r/pp1b3p/1qn1p1p1/1B1pPn2/Q7/P4N2/1P1BNPPP/2R3K1 w - - 0 1",
+  "side": "w",
+  "san": [
+   "Rxc6",
+   "bxc6",
+   "Ba5"
+  ],
+  "uci": [
+   "c1c6",
+   "b7c6",
+   "d2a5"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 7,
+  "title": "Wilhelm Steinitz \u2013 Jonathan Baker, London (simul) 1868",
+  "fen": "2r1k2r/1b1p2q1/p4p2/4p3/PpB1Pp1p/7P/1PPRQPP1/4R1K1 b - - 0 1",
+  "side": "b",
+  "san": [
+   "f3",
+   "Qxf3",
+   "Rxc4"
+  ],
+  "uci": [
+   "f4f3",
+   "e2f3",
+   "c8c4"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 8,
+  "title": "Wilhelm Steinitz \u2013 Johannes Minckwitz, Baden-Baden 1870",
+  "fen": "r3k2r/p1ppbppp/1pn1q3/4P3/2BP2n1/5NB1/1PP1Q1PP/R4K1R b - - 0 1",
+  "side": "b",
+  "san": [
+   "Qxc4",
+   "Qxc4",
+   "Ne3",
+   "Ke2",
+   "Nxc4"
+  ],
+  "uci": [
+   "e6c4",
+   "e2c4",
+   "g4e3",
+   "f1e2",
+   "e3c4"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 9,
+  "title": "Wilhelm Steinitz \u2013 Maximilian Fleissig, Vienna 1873",
+  "fen": "1b6/3n1p2/r1k1p1pp/Pr2P3/1PK2P2/3R4/3B2PP/R7 w - - 0 1",
+  "side": "w",
+  "san": [
+   "Rxd7",
+   "Kxd7",
+   "Kxb5"
+  ],
+  "uci": [
+   "d3d7",
+   "c6d7",
+   "c4b5"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 10,
+  "title": "Wilhelm Steinitz \u2013 Oscar Gelbfuhs, Vienna 1873",
+  "fen": "2b5/4Q1pp/pp3n1k/3p3q/P2P1P2/BP1B2P1/7P/6K1 w - - 0 1",
+  "side": "w",
+  "san": [
+   "Qxf6",
+   "gxf6",
+   "Bf8"
+  ],
+  "uci": [
+   "e7f6",
+   "g7f6",
+   "a3f8"
+  ],
+  "mate": true,
+  "note": ""
+ },
+ {
+  "num": 11,
+  "title": "George Mackenzie \u2013 Wilhelm Steinitz, Vienna 1882",
+  "fen": "rn1qk1nr/ppp2ppp/8/2b1p3/2B1P1b1/5N2/PPPP2PP/RNBQK2R w - - 0 1",
+  "side": "w",
+  "san": [],
+  "uci": [],
+  "mate": false,
+  "note": "Erro conhecido do livro (edi\u00e7\u00e3o 2018): a solu\u00e7\u00e3o impressa \u00e9 de Mackenzie-Steinitz, n\u00e3o desta posi\u00e7\u00e3o. Posi\u00e7\u00e3o sem solu\u00e7\u00e3o no treinador."
+ },
+ {
+  "num": 12,
+  "title": "Wilhelm Steinitz \u2013 Joseph Blackburne, London 1883",
+  "fen": "r1n5/pp2q1kp/2ppr1p1/4p1Q1/8/2N4R/PPP3PP/5RK1 w - - 0 1",
+  "side": "w",
+  "san": [
+   "Qh6",
+   "Kg8",
+   "Rf8",
+   "Qxf8",
+   "Qxh7"
+  ],
+  "uci": [
+   "g5h6",
+   "g7g8",
+   "f1f8",
+   "e7f8",
+   "h6h7"
+  ],
+  "mate": true,
+  "note": ""
+ },
+ {
+  "num": 13,
+  "title": "Isidor Gunsberg \u2013 Wilhelm Steinitz, New York (2) 1890",
+  "fen": "4rrk1/ppp3pp/3p2n1/3Ppqb1/nPP5/6P1/P1NBQP1P/2R1NRK1 b - - 0 1",
+  "side": "b",
+  "san": [
+   "Nc3",
+   "Bxc3",
+   "Bxc1"
+  ],
+  "uci": [
+   "a4c3",
+   "d2c3",
+   "g5c1"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 14,
+  "title": "Wilhelm Steinitz \u2013 Mikhail Chigorin, Havana (8) 1892",
+  "fen": "2kr3r/p4pp1/2p4p/4p3/2n4q/1NPPnP1P/PP2Q2P/R1K2B1R b - - 0 1",
+  "side": "b",
+  "san": [
+   "Rxd3",
+   "Bg2",
+   "Qe1"
+  ],
+  "uci": [
+   "d8d3",
+   "f1g2",
+   "h4e1"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 15,
+  "title": "Wilhelm Steinitz \u2013 Dirk van Foreest, Haarlem (simul) 1896",
+  "fen": "6k1/5pp1/p1n1r2p/2NQ4/1P1p4/P6P/1B1bqPP1/5RK1 b - - 0 1",
+  "side": "b",
+  "san": [
+   "Qxf1"
+  ],
+  "uci": [
+   "e2f1"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 16,
+  "title": "Wilhelm Steinitz \u2013 Reyne, Haarlem (simul) 1896",
+  "fen": "r1bqk1nr/pppp3p/2n2p2/b5p1/2BPPp1P/2P2N2/P5P1/RNBQK2R w - - 0 1",
+  "side": "w",
+  "san": [
+   "Nxg5",
+   "fxg5",
+   "Qh5"
+  ],
+  "uci": [
+   "f3g5",
+   "f6g5",
+   "d1h5"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 17,
+  "title": "Wilhelm Steinitz \u2013 Falk, Moscow 1896",
+  "fen": "2kr1bnr/p1ppqp1p/bpn5/1N4p1/P2PPp2/5N2/1PP2KPP/R1BQ1B1R w - - 0 1",
+  "side": "w",
+  "san": [
+   "Nxa7",
+   "Nxa7",
+   "Bxa6"
+  ],
+  "uci": [
+   "b5a7",
+   "c6a7",
+   "f1a6"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 18,
+  "title": "Wilhelm Steinitz \u2013 T.J.D. Enderle, Haarlem (simul) 1896",
+  "fen": "rn1qk1nr/ppp2ppp/8/2b1p3/2B1P1b1/5N2/PPPP2PP/RNBQK2R w - - 0 1",
+  "side": "w",
+  "san": [
+   "Bxf7",
+   "Kxf7",
+   "Nxe5"
+  ],
+  "uci": [
+   "c4f7",
+   "e8f7",
+   "f3e5"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 19,
+  "title": "Jackson Showalter \u2013 Wilhelm Steinitz, Vienna 1898",
+  "fen": "1k2r3/2p3p1/p4p2/1p3q1p/1n6/PQ2P3/1P2B2P/2KR4 b - - 0 1",
+  "side": "b",
+  "san": [
+   "Rxe3",
+   "Qxb4",
+   "Qc2"
+  ],
+  "uci": [
+   "e8e3",
+   "b3b4",
+   "f5c2"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 20,
+  "title": "Emanuel Lasker \u2013 C.R. McBride, USA (simul) 1902",
+  "fen": "r1bqkbnr/pppp3p/2n2p2/6p1/2BPPp2/5N2/PPP3PP/RNBQK2R w - - 0 1",
+  "side": "w",
+  "san": [
+   "Nxg5",
+   "fxg5",
+   "Qh5"
+  ],
+  "uci": [
+   "f3g5",
+   "f6g5",
+   "d1h5"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 21,
+  "title": "Emanuel Lasker \u2013 E.W. Witchard, Gloucester (simul) 1908",
+  "fen": "rnbqkbnr/pppp3p/5p2/6p1/4Pp1P/5N2/PPPP2P1/RNBQKB1R w - - 0 1",
+  "side": "w",
+  "san": [
+   "Nxg5",
+   "fxg5",
+   "Qh5",
+   "Ke7",
+   "Qxg5"
+  ],
+  "uci": [
+   "f3g5",
+   "f6g5",
+   "d1h5",
+   "e8e7",
+   "h5g5"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 22,
+  "title": "Carl Hartlaub \u2013 Emanuel Lasker, Germany 1908",
+  "fen": "rnbqkb1r/pp1p2pp/2p2p2/4p3/2B5/2P2N2/PPP2PPP/R1BQ1RK1 w - - 0 1",
+  "side": "w",
+  "san": [
+   "Nxe5",
+   "d5",
+   "Qh5",
+   "g6"
+  ],
+  "uci": [
+   "f3e5",
+   "d7d5",
+   "d1h5",
+   "g7g6"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 23,
+  "title": "Emanuel Lasker \u2013 Dawid Janowski, Berlin (1) 1910",
+  "fen": "2r3k1/p3qppp/2pr4/Q2b4/1P2p3/4P3/P3BPPP/2RR2K1 w - - 0 1",
+  "side": "w",
+  "san": [
+   "Rxd5",
+   "Rxd5",
+   "Qxd5"
+  ],
+  "uci": [
+   "d1d5",
+   "d6d5",
+   "a5d5"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 24,
+  "title": "Emanuel Lasker \u2013 Efim Bogoljubov, Atlantic Ocean 1924",
+  "fen": "6k1/2p3pp/q3pn2/1pp1p3/4P3/1P1P1P2/rNP2P1P/1Q3RK1 w - - 0 1",
+  "side": "w",
+  "san": [
+   "Na4"
+  ],
+  "uci": [
+   "b2a4"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 25,
+  "title": "George Thomas \u2013 Emanuel Lasker, Nottingham 1936",
+  "fen": "8/1p3q1k/2p3pp/4P1r1/8/4Q3/PP5P/3R3K b - - 0 1",
+  "side": "b",
+  "san": [
+   "Rxe5",
+   "Qxe5",
+   "Qf3",
+   "Kg1",
+   "Qxd1"
+  ],
+  "uci": [
+   "g5e5",
+   "e3e5",
+   "f7f3",
+   "h1g1",
+   "f3d1"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 26,
+  "title": "Jose Raul Capablanca \u2013 C.E. Watson, Schenectady 1909",
+  "fen": "r5k1/1b1n2r1/p3n2q/1p1pPRN1/2pP3P/2P3P1/PPBQ4/5R1K w - - 0 1",
+  "side": "w",
+  "san": [
+   "Rf6",
+   "Nxf6",
+   "Rxf6"
+  ],
+  "uci": [
+   "f5f6",
+   "d7f6",
+   "f1f6"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 27,
+  "title": "Jose Raul Capablanca \u2013 E.B. Schrader, Saint Louis (simul) 1909",
+  "fen": "r1b2rk1/p2p1p2/2p5/1p2PPqn/1b1p2N1/1B1P3Q/PPP3PP/R4RK1 w - - 0 1",
+  "side": "w",
+  "san": [
+   "Qxh5",
+   "Qxh5",
+   "Nf6",
+   "Kh8",
+   "Nxh5"
+  ],
+  "uci": [
+   "h3h5",
+   "g5h5",
+   "g4f6",
+   "g8h8",
+   "f6h5"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 28,
+  "title": "Jose Raul Capablanca \u2013 D.W. Pomeroy, Saint Louis (simul) 1909",
+  "fen": "r5r1/p1p1k3/3q3B/5p2/4p3/1P6/P1P1QPP1/R4RK1 b - - 0 1",
+  "side": "b",
+  "san": [
+   "Rxg2"
+  ],
+  "uci": [
+   "g8g2"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 29,
+  "title": "Jose Raul Capablanca \u2013 T.A. Carter, Saint Louis (simul) 1909",
+  "fen": "6rk/p1q2p2/2p1rb1P/1p2pN2/4P1Q1/2PP4/PPB5/2K4R w - - 0 1",
+  "side": "w",
+  "san": [
+   "Qg7",
+   "Rxg7",
+   "hxg7",
+   "Kg8",
+   "Rh8"
+  ],
+  "uci": [
+   "g4g7",
+   "g8g7",
+   "h6g7",
+   "h8g8",
+   "h1h8"
+  ],
+  "mate": true,
+  "note": ""
+ },
+ {
+  "num": 30,
+  "title": "Jose Raul Capablanca \u2013 Frank Marshall, New York 1910",
+  "fen": "4q1k1/2r3pp/1p6/8/1b2N3/4R1P1/PP3P1P/R5K1 w - - 0 1",
+  "side": "w",
+  "san": [
+   "Nf6",
+   "gxf6",
+   "Rxe8"
+  ],
+  "uci": [
+   "e4f6",
+   "g7f6",
+   "e3e8"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 31,
+  "title": "Jose Raul Capablanca \u2013 Luis Piazzini, Buenos Aires 1911",
+  "fen": "4k3/1bp4r/p7/1p1P4/2P3pN/1P2r1P1/1BP2RPK/8 b - - 0 1",
+  "side": "b",
+  "san": [
+   "Rxh4",
+   "gxh4",
+   "g3",
+   "Kg1",
+   "gxf2"
+  ],
+  "uci": [
+   "h7h4",
+   "g3h4",
+   "g4g3",
+   "h2g1",
+   "g3f2"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 32,
+  "title": "Jose Raul Capablanca \u2013 Rasmussen, Copenhagen (simul) 1911",
+  "fen": "2q4k/5Qp1/4B2p/p1p5/1P6/6PK/r4P1P/8 b - - 0 1",
+  "side": "b",
+  "san": [
+   "Rxf2",
+   "Qxf2",
+   "Qxe6"
+  ],
+  "uci": [
+   "a2f2",
+   "f7f2",
+   "c8e6"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 33,
+  "title": "Jose Raul Capablanca \u2013 Will Randolph, New York 1912",
+  "fen": "5Rnk/pp1q4/7p/3p2rN/3Pp1Q1/2P5/PP5P/6K1 w - - 0 1",
+  "side": "w",
+  "san": [
+   "Qxg5",
+   "hxg5",
+   "Rxg8",
+   "Kxg8",
+   "Nf6",
+   "Kf7",
+   "Nxd7"
+  ],
+  "uci": [
+   "g4g5",
+   "h6g5",
+   "f8g8",
+   "h8g8",
+   "h5f6",
+   "g8f7",
+   "f6d7"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 34,
+  "title": "Jose Raul Capablanca \u2013 F.S. Dunkelsbuhler, London (simul) 1913",
+  "fen": "r1bq2k1/pp3rpp/2n2b2/3p1p2/3P4/BQPB1N2/P4PPP/R3R1K1 w - - 0 1",
+  "side": "w",
+  "san": [
+   "Qxd5",
+   "Qxd5",
+   "Re8",
+   "Rf8",
+   "Rxf8"
+  ],
+  "uci": [
+   "b3d5",
+   "d8d5",
+   "e1e8",
+   "f7f8",
+   "e8f8"
+  ],
+  "mate": true,
+  "note": ""
+ },
+ {
+  "num": 35,
+  "title": "Albert Beauregard Hodges \u2013 Jose Raul Capablanca, New York 1915",
+  "fen": "2r3k1/pb2bp1p/1p2p1p1/8/q1NPP3/3B4/P3QPPP/3R2K1 b - - 0 1",
+  "side": "b",
+  "san": [
+   "Bxe4",
+   "Bxe4",
+   "Rxc4"
+  ],
+  "uci": [
+   "b7e4",
+   "d3e4",
+   "c8c4"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 36,
+  "title": "Jose Raul Capablanca \u2013 Einar Michelsen, New York (simul) 1915",
+  "fen": "6r1/2r1k3/R3p3/p4pPp/1pPK1P2/1P3B1P/P7/8 w - - 0 1",
+  "side": "w",
+  "san": [
+   "Rxe6",
+   "Kxe6",
+   "Bd5",
+   "Kd6",
+   "Bxg8"
+  ],
+  "uci": [
+   "a6e6",
+   "e7e6",
+   "f3d5",
+   "e6d6",
+   "d5g8"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 37,
+  "title": "Jose Raul Capablanca \u2013 N.N., New York 1918",
+  "fen": "r4r1k/pppqNppp/3p1B2/4p3/3nP3/3P1b2/PPPQ1PPP/R4RK1 w - - 0 1",
+  "side": "w",
+  "san": [
+   "Bxg7",
+   "Kxg7",
+   "Qg5",
+   "Kh8",
+   "Qf6"
+  ],
+  "uci": [
+   "f6g7",
+   "h8g7",
+   "d2g5",
+   "g7h8",
+   "g5f6"
+  ],
+  "mate": true,
+  "note": ""
+ },
+ {
+  "num": 38,
+  "title": "Jose Raul Capablanca \u2013 J. Birch, Glasgow 1919",
+  "fen": "3r2k1/2p2pp1/p1Q2n1p/7q/8/1P1N2P1/P1P2P2/R3K3 b - - 0 1",
+  "side": "b",
+  "san": [
+   "Rxd3",
+   "cxd3",
+   "Qe5",
+   "Kd2",
+   "Qxa1"
+  ],
+  "uci": [
+   "d8d3",
+   "c2d3",
+   "h5e5",
+   "e1d2",
+   "e5a1"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 39,
+  "title": "Jose Raul Capablanca \u2013 G.H. Hadland, Thornton Heath 1919",
+  "fen": "r1b2rk1/pp3qpp/2p1p3/2Ppb1PP/5B2/3BP3/PP3Q2/2R1K2R w - - 0 1",
+  "side": "w",
+  "san": [
+   "Bxh7",
+   "Kh8",
+   "g6"
+  ],
+  "uci": [
+   "d3h7",
+   "g8h8",
+   "g5g6"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 40,
+  "title": "Jose Raul Capablanca \u2013 Milan Vidmar, London 1922",
+  "fen": "2r2rk1/pQ1n1pp1/1p2p2p/3p4/P2P4/4P2P/1qB2PP1/2R2RK1 w - - 0 1",
+  "side": "w",
+  "san": [
+   "Bh7",
+   "Kxh7",
+   "Rxc8",
+   "Rxc8",
+   "Qxc8"
+  ],
+  "uci": [
+   "c2h7",
+   "g8h7",
+   "c1c8",
+   "f8c8",
+   "b7c8"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 41,
+  "title": "Jose Raul Capablanca \u2013 W. Malowan, New York (simul) 1922",
+  "fen": "3k4/p1p2prr/1p5N/3PRPP1/b1P5/4B3/P4K2/8 w - - 0 1",
+  "side": "w",
+  "san": [
+   "Nxf7",
+   "Rxf7",
+   "g6",
+   "Rxf5",
+   "Rxf5",
+   "Rg7",
+   "Bf4"
+  ],
+  "uci": [
+   "h6f7",
+   "g7f7",
+   "g5g6",
+   "f7f5",
+   "e5f5",
+   "h7g7",
+   "e3f4"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 42,
+  "title": "Jose Raul Capablanca \u2013 N.N., Moscow (simul) 1925",
+  "fen": "r3k2r/pbp2qb1/1pn1p2p/3nP1pQ/3PNp2/2PB4/PP1N1BPP/R4RK1 w - - 0 1",
+  "side": "w",
+  "san": [
+   "Nd6",
+   "cxd6",
+   "Bg6"
+  ],
+  "uci": [
+   "e4d6",
+   "c7d6",
+   "d3g6"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 43,
+  "title": "Jose Raul Capablanca \u2013 Jacques Mieses, Bad Kissingen 1928",
+  "fen": "4k3/1r2r1pp/1nR2p2/pp1p4/1N1P2P1/1R2PP2/PP3K1P/8 w - - 0 1",
+  "side": "w",
+  "san": [
+   "Rxb6",
+   "axb4"
+  ],
+  "uci": [
+   "c6b6",
+   "a5b4"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 44,
+  "title": "Jose Raul Capablanca \u2013 Arpad Vajda, Budapest 1929",
+  "fen": "7r/1p3pp1/pn1kb2p/3p4/3N1P1P/PP1BP3/3K2P1/2R5 w - - 0 1",
+  "side": "w",
+  "san": [
+   "Bxa6",
+   "bxa6",
+   "Rc6",
+   "Ke7",
+   "Rxb6"
+  ],
+  "uci": [
+   "d3a6",
+   "b7a6",
+   "c1c6",
+   "d6e7",
+   "c6b6"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 45,
+  "title": "Jose Raul Capablanca \u2013 Albert Becker, Karlsbad 1929",
+  "fen": "r3nrk1/1bp2ppp/pp2p3/3q2N1/1b1PNP2/3B2P1/PP2QP1P/2RR2K1 w - - 0 1",
+  "side": "w",
+  "san": [
+   "Nxh7",
+   "f5"
+  ],
+  "uci": [
+   "g5h7",
+   "f7f5"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 46,
+  "title": "Jose Raul Capablanca \u2013 Manuel Larrea, Mexico (simul) 1933",
+  "fen": "r1b1k2r/2qp1ppp/ppnbpn2/8/2PNP3/P1N1BP2/1P4PP/2RQKB1R w - - 0 1",
+  "side": "w",
+  "san": [
+   "Ndb5",
+   "axb5",
+   "Nxb5",
+   "Bg3",
+   "hxg3",
+   "Qxg3",
+   "Bf2"
+  ],
+  "uci": [
+   "d4b5",
+   "a6b5",
+   "c3b5",
+   "d6g3",
+   "h2g3",
+   "c7g3",
+   "e3f2"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 47,
+  "title": "Vera Menchik \u2013 Jose Raul Capablanca, Margate 1935",
+  "fen": "4r1k1/6qp/pp4p1/2pP4/4Pp2/1P6/P1R3PP/4Q2K b - - 0 1",
+  "side": "b",
+  "san": [
+   "Rxe4",
+   "Qxe4",
+   "Qa1"
+  ],
+  "uci": [
+   "e8e4",
+   "e1e4",
+   "g7a1"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 48,
+  "title": "Jose Raul Capablanca \u2013 Grigory Levenfish, Moscow 1935",
+  "fen": "2bq1r2/4bpk1/4pp1N/7Q/1p1p4/3B4/PP3PPP/R5K1 w - - 0 1",
+  "side": "w",
+  "san": [
+   "Nxf7",
+   "Rxf7",
+   "Qh7",
+   "Kf8",
+   "Qh8"
+  ],
+  "uci": [
+   "h6f7",
+   "f8f7",
+   "h5h7",
+   "g7f8",
+   "h7h8"
+  ],
+  "mate": true,
+  "note": ""
+ },
+ {
+  "num": 49,
+  "title": "Jose Raul Capablanca \u2013 Mikhail Botvinnik, Moscow 1936",
+  "fen": "r3r1k1/3b2pp/2p5/p1RpPp2/3Q1P2/1q2P1P1/6BP/R5K1 w - - 0 1",
+  "side": "w",
+  "san": [
+   "Rxd5",
+   "cxd5",
+   "Bxd5"
+  ],
+  "uci": [
+   "c5d5",
+   "c6d5",
+   "g2d5"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 50,
+  "title": "Jose Raul Capablanca \u2013 Guillermo Vassaux, Buenos Aires (ol) 1939",
+  "fen": "r3br1k/pp5p/4B1p1/4NpP1/P2Pn3/q1PQ3R/7P/3R2K1 w - - 0 1",
+  "side": "w",
+  "san": [
+   "Rxh7",
+   "Kxh7",
+   "Qh3",
+   "Kg7",
+   "Qh6"
+  ],
+  "uci": [
+   "h3h7",
+   "h8h7",
+   "d3h3",
+   "h7g7",
+   "h3h6"
+  ],
+  "mate": true,
+  "note": ""
+ },
+ {
+  "num": 51,
+  "title": "Alexander Alekhine \u2013 Sergey Petrov, corr. 1902",
+  "fen": "5rk1/ppp2ppp/6q1/2b1P3/3r4/2N1BQ1b/PP3PPP/R3R1K1 b - - 0 1",
+  "side": "b",
+  "san": [
+   "Bxg2",
+   "Qg3",
+   "Rg4"
+  ],
+  "uci": [
+   "h3g2",
+   "f3g3",
+   "d4g4"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 52,
+  "title": "Apollon Viakhirev \u2013 Alexander Alekhine, corr. 1906",
+  "fen": "4r2k/ppp3pp/8/1PPb1p2/3P1P1b/P1Q2p1P/7R/R4KBq b - - 0 1",
+  "side": "b",
+  "san": [
+   "Qg2",
+   "Rxg2",
+   "fxg2"
+  ],
+  "uci": [
+   "h1g2",
+   "h2g2",
+   "f3g2"
+  ],
+  "mate": true,
+  "note": ""
+ },
+ {
+  "num": 53,
+  "title": "Benjamin Blumenfeld \u2013 Alexander Alekhine, Moscow (2) 1908",
+  "fen": "3r1b1k/pp4p1/2p1Qp2/5N2/PP2Pp2/2Pq4/5PKP/5R2 b - - 0 1",
+  "side": "b",
+  "san": [
+   "f3",
+   "Kg1",
+   "Qxf1",
+   "Kxf1",
+   "Rd1"
+  ],
+  "uci": [
+   "f4f3",
+   "g2g1",
+   "d3f1",
+   "g1f1",
+   "d8d1"
+  ],
+  "mate": true,
+  "note": ""
+ },
+ {
+  "num": 54,
+  "title": "J. Goldfarb \u2013 Alexander Alekhine, St Petersburg 1909",
+  "fen": "r1b2rk1/pp4pp/2pb4/3p1pq1/2PP4/1N1BPR2/PPQ3PP/4R1K1 b - - 0 1",
+  "side": "b",
+  "san": [
+   "Bxh2",
+   "Kxh2",
+   "Qh4",
+   "Rh3",
+   "Qxe1"
+  ],
+  "uci": [
+   "d6h2",
+   "g1h2",
+   "g5h4",
+   "f3h3",
+   "h4e1"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 55,
+  "title": "Alexander Alekhine \u2013 B. Lyubimov, Moscow 1909",
+  "fen": "q6r/1b4bp/4k1p1/1p2Pn2/2pPp1Q1/2P5/1P1N2PP/2B2RK1 w - - 0 1",
+  "side": "w",
+  "san": [
+   "Rxf5",
+   "gxf5",
+   "Qxg7"
+  ],
+  "uci": [
+   "f1f5",
+   "g6f5",
+   "g4g7"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 56,
+  "title": "Alexander Alekhine \u2013 Stefan Izbinsky, St Petersburg 1909",
+  "fen": "5rk1/1b1p1ppp/1qr1p3/p2pP3/P4P2/Q2B4/1PP3PP/R4R1K w - - 0 1",
+  "side": "w",
+  "san": [
+   "Bxh7",
+   "Kxh7",
+   "Qxf8"
+  ],
+  "uci": [
+   "d3h7",
+   "g8h7",
+   "a3f8"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 57,
+  "title": "V. Rozanov/N. Tselikov \u2013 Alexander Alekhine, Moscow 1915",
+  "fen": "5r1k/pp4pp/2p5/8/4n3/5NPQ/P3Bq1P/4R2K b - - 0 1",
+  "side": "b",
+  "san": [
+   "Qxe1",
+   "Nxe1",
+   "Nf2",
+   "Kg2",
+   "Nxh3",
+   "Kxh3",
+   "Re8"
+  ],
+  "uci": [
+   "f2e1",
+   "f3e1",
+   "e4f2",
+   "h1g2",
+   "f2h3",
+   "g2h3",
+   "f8e8"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 58,
+  "title": "Leifchild Leif-Jones \u2013 Alexander Alekhine, London (simul) 1923",
+  "fen": "r4rk1/pp2bppp/1qp1p3/4Pb2/Q1P1nB2/2N5/PP1RBPPP/5RK1 w - - 0 1",
+  "side": "w",
+  "san": [
+   "Nxe4",
+   "Bxe4",
+   "c5",
+   "Bxc5",
+   "Qxe4"
+  ],
+  "uci": [
+   "c3e4",
+   "f5e4",
+   "c4c5",
+   "e7c5",
+   "a4e4"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 59,
+  "title": "O. Friedmann \u2013 Alexander Alekhine, Czechoslovakia 1925",
+  "fen": "2r5/pp1bkp1Q/2nbpq2/3p1p2/3P1Pr1/2NBP1N1/PP4PP/2R2RK1 w - - 0 1",
+  "side": "w",
+  "san": [
+   "Nxf5",
+   "exf5",
+   "Nxd5"
+  ],
+  "uci": [
+   "g3f5",
+   "e6f5",
+   "c3d5"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 60,
+  "title": "Alexander Alekhine \u2013 Frederick Yates, Baden-Baden 1925",
+  "fen": "r1bqr1k1/1p1nbpp1/p1p3p1/3p4/3P1B2/2NBP2P/PP3PP1/2RQ1RK1 w - - 0 1",
+  "side": "w",
+  "san": [
+   "Nxd5",
+   "Bd6",
+   "Bxd6"
+  ],
+  "uci": [
+   "c3d5",
+   "e7d6",
+   "f4d6"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 61,
+  "title": "Arpad Vajda \u2013 Alexander Alekhine, Semmering 1926",
+  "fen": "3r2k1/q1p1nppp/p3n3/1pb1p3/4P2N/1PP3PP/PBB1QPK1/7R b - - 0 1",
+  "side": "b",
+  "san": [
+   "Bxf2",
+   "Qxf2",
+   "Qxf2",
+   "Kxf2",
+   "Rd2",
+   "Ke3",
+   "Rxc2"
+  ],
+  "uci": [
+   "c5f2",
+   "e2f2",
+   "a7f2",
+   "g2f2",
+   "d8d2",
+   "f2e3",
+   "d2c2"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 62,
+  "title": "Roberto Grau \u2013 Alexander Alekhine, San Remo 1930",
+  "fen": "1Q6/p4pkp/3p2p1/3P4/q7/P3rBbP/6P1/5R1K b - - 0 1",
+  "side": "b",
+  "san": [
+   "Rxf3",
+   "gxf3",
+   "Qd1"
+  ],
+  "uci": [
+   "e3f3",
+   "g2f3",
+   "a4d1"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 63,
+  "title": "Alexander Alekhine \u2013 Vasic, Banja Luka (simul) 1931",
+  "fen": "r1bqk2r/p1pn1pp1/1p2pn1p/8/3P4/B1PB4/P1P1QPPP/R3K1NR w - - 0 1",
+  "side": "w",
+  "san": [
+   "Qxe6",
+   "fxe6",
+   "Bg6"
+  ],
+  "uci": [
+   "e2e6",
+   "f7e6",
+   "d3g6"
+  ],
+  "mate": true,
+  "note": ""
+ },
+ {
+  "num": 64,
+  "title": "Alexander Alekhine \u2013 Rumjancev, Sarajevo (simul) 1931",
+  "fen": "r2qk2r/1p1b1pp1/p1pBpn1p/2P1N3/1n1P4/3B4/PPQ2PPP/2KR3R w - - 0 1",
+  "side": "w",
+  "san": [
+   "Bg6",
+   "fxg6",
+   "Qxg6"
+  ],
+  "uci": [
+   "d3g6",
+   "f7g6",
+   "c2g6"
+  ],
+  "mate": true,
+  "note": ""
+ },
+ {
+  "num": 65,
+  "title": "Adolf Fink \u2013 Alexander Alekhine, Pasadena 1932",
+  "fen": "1r2r1k1/p1pbqppp/Q2b1n2/3p4/P2P4/2P5/1P2BPPP/R1B1KN1R b - - 0 1",
+  "side": "b",
+  "san": [
+   "Bb5",
+   "axb5",
+   "Qxe2"
+  ],
+  "uci": [
+   "d7b5",
+   "a4b5",
+   "e7e2"
+  ],
+  "mate": true,
+  "note": ""
+ },
+ {
+  "num": 66,
+  "title": "Alexander Alekhine \u2013 Jobbahazai, Vienna (simul) 1936",
+  "fen": "1r4k1/pqp2pbp/2Q2np1/1N2p3/8/1P5P/PBP2PP1/3R2K1 w - - 0 1",
+  "side": "w",
+  "san": [
+   "Rd8",
+   "Bf8",
+   "Qxb7"
+  ],
+  "uci": [
+   "d1d8",
+   "g7f8",
+   "c6b7"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 67,
+  "title": "Alexander Alekhine \u2013 Rowena Bruce, Plymouth 1938",
+  "fen": "rn1qkb1r/pp3p1b/2p1pnpp/4N3/2B4P/6N1/PPPPQPP1/R1B1K2R w - - 0 1",
+  "side": "w",
+  "san": [
+   "Nxf7",
+   "Kxf7",
+   "Qxe6",
+   "Kg7",
+   "Qf7"
+  ],
+  "uci": [
+   "e5f7",
+   "e8f7",
+   "e2e6",
+   "f7g7",
+   "e6f7"
+  ],
+  "mate": true,
+  "note": ""
+ },
+ {
+  "num": 68,
+  "title": "Alexander Alekhine \u2013 S. Lopo, Estoril (simul) 1940",
+  "fen": "3n4/2prR1pk/p2r1p1p/1p5P/5P1P/P1B2K2/1PP5/4R3 w - - 0 1",
+  "side": "w",
+  "san": [
+   "Bxf6"
+  ],
+  "uci": [
+   "c3f6"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 69,
+  "title": "Alexander Alekhine \u2013 A. Aragao, Estoril (simul) 1940",
+  "fen": "6r1/1p2R3/p5k1/2p5/4Nr1P/8/PP5P/6K1 b - - 0 1",
+  "side": "b",
+  "san": [
+   "Rxe4",
+   "Rxe4",
+   "Kf5",
+   "Kf2",
+   "Kxe4"
+  ],
+  "uci": [
+   "f4e4",
+   "e7e4",
+   "g6f5",
+   "g1f2",
+   "f5e4"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 70,
+  "title": "Alexander Alekhine \u2013 Salvatierra, Madrid (simul) 1941",
+  "fen": "r1b2rk1/ppqnbppp/2p1pn2/3p2B1/2PP4/2NBPN2/PPQ2PPP/R3K2R w - - 0 1",
+  "side": "w",
+  "san": [
+   "Bxh7",
+   "Nxh7",
+   "Bxe7"
+  ],
+  "uci": [
+   "d3h7",
+   "f6h7",
+   "g5e7"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 71,
+  "title": "Alexander Alekhine \u2013 J.M. De Cossio, San Sebastian (simul) 1944",
+  "fen": "r1b1qrk1/pppp1ppp/1bn3n1/3Np1BQ/2B1P3/3P1N2/PPP2PPP/R3K2R w - - 0 1",
+  "side": "w",
+  "san": [
+   "Nf6",
+   "gxf6",
+   "Bxf6"
+  ],
+  "uci": [
+   "d5f6",
+   "g7f6",
+   "g5f6"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 72,
+  "title": "Alexander Alekhine \u2013 M. Ricondo, Santander (simul) 1945",
+  "fen": "r2qrbk1/1bp2ppp/p2p1n2/2p2NB1/4P3/2N2Q2/PPP2PPP/R3R1K1 w - - 0 1",
+  "side": "w",
+  "san": [
+   "Nh6",
+   "gxh6",
+   "Bxf6"
+  ],
+  "uci": [
+   "f5h6",
+   "g7h6",
+   "g5f6"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 73,
+  "title": "Max Euwe \u2013 Eelke Wiersma, Amsterdam 1920",
+  "fen": "r4r1k/ppn1NBpp/4b3/4P3/3p1R2/1P6/P1P3PP/R5K1 w - - 0 1",
+  "side": "w",
+  "san": [
+   "Ng6",
+   "hxg6",
+   "Rh4"
+  ],
+  "uci": [
+   "e7g6",
+   "h7g6",
+   "f4h4"
+  ],
+  "mate": true,
+  "note": ""
+ },
+ {
+  "num": 74,
+  "title": "Horace Bigelow \u2013 Max Euwe, Bromley 1920",
+  "fen": "2r2rk1/pp1bnp2/3q1n1Q/3p1P2/4p2N/1BPP4/P1P3PP/R4RK1 b - - 0 1",
+  "side": "b",
+  "san": [
+   "Qxh2",
+   "Kxh2",
+   "Ng4",
+   "Kg3",
+   "Nxh6"
+  ],
+  "uci": [
+   "d6h2",
+   "g1h2",
+   "f6g4",
+   "h2g3",
+   "g4h6"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 75,
+  "title": "Theodor Gruber \u2013 Max Euwe, Vienna 1921",
+  "fen": "5rk1/pbp2ppp/qr6/8/5Q2/1PP5/P4PP1/R1B2RK1 b - - 0 1",
+  "side": "b",
+  "san": [
+   "Bxg2",
+   "Kxg2",
+   "Rg6"
+  ],
+  "uci": [
+   "b7g2",
+   "g1g2",
+   "b6g6"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 76,
+  "title": "Max Euwe \u2013 Efim Bogoljubov, Maehrisch Ostrau 1923",
+  "fen": "r1b2rk1/pp1p1ppp/2n2n2/q7/2P5/P1N2NP1/3QPKBP/R1B4R b - - 0 1",
+  "side": "b",
+  "san": [
+   "Qxc3",
+   "Qxc3",
+   "Ne4",
+   "Kf1",
+   "Nxc3"
+  ],
+  "uci": [
+   "a5c3",
+   "d2c3",
+   "f6e4",
+   "f2f1",
+   "e4c3"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 77,
+  "title": "Max Euwe \u2013 Jacques Davidson, Amsterdam (1) 1924",
+  "fen": "3Q4/p4pkp/1p3np1/2q5/4p3/4P1N1/PP3PPP/6K1 w - - 0 1",
+  "side": "w",
+  "san": [
+   "Qxf6",
+   "Kxf6",
+   "Nxe4",
+   "Ke5",
+   "Nxc5",
+   "bxc5"
+  ],
+  "uci": [
+   "d8f6",
+   "g7f6",
+   "g3e4",
+   "f6e5",
+   "e4c5",
+   "b6c5"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 78,
+  "title": "Willem Schelfhout \u2013 Max Euwe, Utrecht 1926",
+  "fen": "3r4/p2q1pkp/1pn1bnp1/2p1p3/P1N1P3/1PP1Q1PP/5PK1/4RBN1 b - - 0 1",
+  "side": "b",
+  "san": [
+   "Nxe4",
+   "Qxe4",
+   "Bd5"
+  ],
+  "uci": [
+   "f6e4",
+   "e3e4",
+   "e6d5"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 79,
+  "title": "Birger Rasmusson \u2013 Max Euwe, London (ol) 1927",
+  "fen": "2kr4/p1p2ppp/3rb3/8/2P5/1R1BR3/P4PPP/5K2 b - - 0 1",
+  "side": "b",
+  "san": [
+   "Rxd3",
+   "Rexd3",
+   "Rxd3",
+   "Rxd3",
+   "Bxc4",
+   "Ke2"
+  ],
+  "uci": [
+   "d6d3",
+   "e3d3",
+   "d8d3",
+   "b3d3",
+   "e6c4",
+   "f1e2"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 80,
+  "title": "Albert Becker \u2013 Max Euwe, Hague 1928",
+  "fen": "6k1/3q3p/p1p3pQ/1p1p4/3P2RP/1P3P2/r3r1P1/5R1K b - - 0 1",
+  "side": "b",
+  "san": [
+   "Rxg2",
+   "Rxg2",
+   "Qh3",
+   "Kg1",
+   "Qxg2"
+  ],
+  "uci": [
+   "e2g2",
+   "g4g2",
+   "d7h3",
+   "h1g1",
+   "h3g2"
+  ],
+  "mate": true,
+  "note": ""
+ },
+ {
+  "num": 81,
+  "title": "B. Colin \u2013 Max Euwe, Bern 1932",
+  "fen": "6k1/6pp/p1p3r1/3p4/P2P1Pq1/1R2PR2/2Q1K1P1/7r b - - 0 1",
+  "side": "b",
+  "san": [
+   "Qxg2",
+   "Rf2",
+   "Qxf2",
+   "Kxf2",
+   "Rh2",
+   "Kf3",
+   "Rxc2"
+  ],
+  "uci": [
+   "g4g2",
+   "f3f2",
+   "g2f2",
+   "e2f2",
+   "h1h2",
+   "f2f3",
+   "h2c2"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 82,
+  "title": "Dirk van Foreest \u2013 Max Euwe, Netherlands 1932",
+  "fen": "1r2nrk1/p1p2pp1/4bb1p/3p4/q4B2/P1PB1Q1P/1P2NPP1/1R1R2K1 b - - 0 1",
+  "side": "b",
+  "san": [
+   "Rxb2",
+   "Rxb2",
+   "Qxd1"
+  ],
+  "uci": [
+   "b8b2",
+   "b1b2",
+   "a4d1"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 83,
+  "title": "Alexander Alekhine \u2013 Max Euwe, Netherlands (23) 1935",
+  "fen": "5rk1/p4ppp/b3p3/2n1N3/Pp2P3/1P1r4/3N1PPP/R2R2K1 b - - 0 1",
+  "side": "b",
+  "san": [
+   "Rxd2",
+   "Rxd2",
+   "Nxb3"
+  ],
+  "uci": [
+   "d3d2",
+   "d1d2",
+   "c5b3"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 84,
+  "title": "Max Euwe \u2013 Efim Bogoljubov, Bad Nauheim/Stuttgart/Garmisch 1937",
+  "fen": "2r1r2k/p4pp1/2pBnb1p/q1Pp4/3P4/P2R4/2Q1NPPP/3R2K1 b - - 0 1",
+  "side": "b",
+  "san": [
+   "Nxd4",
+   "Rxd4",
+   "Bxd4",
+   "Rxd4",
+   "Qe1"
+  ],
+  "uci": [
+   "e6d4",
+   "d3d4",
+   "f6d4",
+   "d1d4",
+   "a5e1"
+  ],
+  "mate": true,
+  "note": ""
+ },
+ {
+  "num": 85,
+  "title": "Nicolaas Cortlever \u2013 Max Euwe, Beverwijk 1941",
+  "fen": "r1bn1b1r/pp2k1pp/5p2/1B2p3/5B2/5N2/PPP2PPP/2KR3R w - - 0 1",
+  "side": "w",
+  "san": [
+   "Nxe5",
+   "Ne6",
+   "Bg5"
+  ],
+  "uci": [
+   "f3e5",
+   "d8e6",
+   "f4g5"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 86,
+  "title": "Max Euwe \u2013 Henry Grob, Zurich 1947",
+  "fen": "2r2rk1/5ppp/p1pp4/2p1n1q1/4P2b/1PN4P/PBPRQPP1/R5K1 b - - 0 1",
+  "side": "b",
+  "san": [
+   "Nf3",
+   "Qxf3",
+   "Qxd2"
+  ],
+  "uci": [
+   "e5f3",
+   "e2f3",
+   "g5d2"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 87,
+  "title": "Theo van Scheltinga \u2013 Max Euwe, Amsterdam 1948",
+  "fen": "8/2q3pk/1p2p2p/2n5/2B5/P3PQ2/5PKP/8 w - - 0 1",
+  "side": "w",
+  "san": [
+   "Bxe6",
+   "Nxe6",
+   "Qf5",
+   "Kh8",
+   "Qxe6"
+  ],
+  "uci": [
+   "c4e6",
+   "c5e6",
+   "f3f5",
+   "h7h8",
+   "f5e6"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 88,
+  "title": "Jan Visser \u2013 Max Euwe, Baarn 1949",
+  "fen": "r7/3k3p/6p1/N1P2p2/1p2p2P/3bPP2/5KP1/R7 b - - 0 1",
+  "side": "b",
+  "san": [
+   "Rxa5",
+   "Rxa5",
+   "b3"
+  ],
+  "uci": [
+   "a8a5",
+   "a1a5",
+   "b4b3"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 89,
+  "title": "Max Euwe \u2013 Nicolaas Cortlever, Amsterdam 1954",
+  "fen": "4rrk1/pp2p3/2pqP1p1/4Rp1p/P2P1n1P/6Q1/1P3PP1/1N1R2K1 b - - 0 1",
+  "side": "b",
+  "san": [
+   "Qxe5",
+   "dxe5",
+   "Ne2",
+   "Kh2",
+   "Nxg3"
+  ],
+  "uci": [
+   "d6e5",
+   "d4e5",
+   "f4e2",
+   "g1h2",
+   "e2g3"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 90,
+  "title": "Max Euwe \u2013 Rafael Cintron, Munich (ol) 1958",
+  "fen": "3r2k1/2q1b2p/ppnpPpp1/2pB4/2P2PPB/PP1R3P/3Q4/6K1 w - - 0 1",
+  "side": "w",
+  "san": [
+   "Bxf6",
+   "Bxf6",
+   "e7",
+   "Kg7",
+   "exd8=Q"
+  ],
+  "uci": [
+   "h4f6",
+   "e7f6",
+   "e6e7",
+   "g8g7",
+   "e7d8q"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 91,
+  "title": "C.H.O\u2019D. Alexander \u2013 Mikhail Botvinnik, Nottingham 1936",
+  "fen": "3r2k1/p1q2pbp/1pn1p1p1/2p5/4P3/4B1P1/PPP1RPBP/2Q4K b - - 0 1",
+  "side": "b",
+  "san": [
+   "Bxb2",
+   "Qxb2",
+   "Rd1",
+   "Bf1",
+   "Rxf1",
+   "Kg2",
+   "Rd1"
+  ],
+  "uci": [
+   "g7b2",
+   "c1b2",
+   "d8d1",
+   "g2f1",
+   "d1f1",
+   "h1g2",
+   "f1d1"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 92,
+  "title": "Andor Lilienthal \u2013 Mikhail Botvinnik, Moscow 1945",
+  "fen": "1k6/pp3pp1/rr6/3p2Np/2pPnP2/q1P1P2P/P1R3P1/K1QR4 b - - 0 1",
+  "side": "b",
+  "san": [
+   "Nxc3",
+   "Qxa3"
+  ],
+  "uci": [
+   "e4c3",
+   "c1a3"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 93,
+  "title": "Mikhail Botvinnik \u2013 Ludek Pachman, Moscow 1947",
+  "fen": "r3r1k1/ppp2ppp/2nb1q2/6Rn/2BP4/P1NQBP1P/1P3P2/2KR4 b - - 0 1",
+  "side": "b",
+  "san": [
+   "Rxe3",
+   "Qxe3",
+   "Bf4"
+  ],
+  "uci": [
+   "e8e3",
+   "d3e3",
+   "d6f4"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 94,
+  "title": "Mikhail Botvinnik \u2013 Tigran Petrosian, Moscow 1966",
+  "fen": "7k/p6p/6p1/2b2b2/2P5/2R1pBP1/P2rR1KP/8 b - - 0 1",
+  "side": "b",
+  "san": [
+   "Be4",
+   "Bxe4"
+  ],
+  "uci": [
+   "f5e4",
+   "f3e4"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 95,
+  "title": "Bent Larsen \u2013 Mikhail Botvinnik, Leiden 1970",
+  "fen": "3q3k/1pp3pp/5p2/1P6/4PQ2/3B2P1/1r3b1P/R6K w - - 0 1",
+  "side": "w",
+  "san": [
+   "Qxc7"
+  ],
+  "uci": [
+   "f4c7"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 96,
+  "title": "Vassily Smyslov \u2013 Mikhail Govbinder, Moscow 1967",
+  "fen": "r4rk1/p3qpp1/2p2n2/3pb2p/3Q2B1/1PN1P3/PB3PPP/2R2RK1 w - - 0 1",
+  "side": "w",
+  "san": [
+   "Nxd5",
+   "cxd5",
+   "Qxe5",
+   "Qxe5",
+   "Bxe5"
+  ],
+  "uci": [
+   "c3d5",
+   "c6d5",
+   "d4e5",
+   "e7e5",
+   "b2e5"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 97,
+  "title": "Shenreder \u2013 Mikhail Tal, Riga 1951",
+  "fen": "r4rk1/pp1b3p/2p4q/3p1p2/3P2n1/2NBP1PR/PP3PK1/R2Q4 b - - 0 1",
+  "side": "b",
+  "san": [
+   "Qxh3",
+   "Kxh3",
+   "Nxf2",
+   "Kg2",
+   "Nxd1",
+   "Rxd1"
+  ],
+  "uci": [
+   "h6h3",
+   "g2h3",
+   "g4f2",
+   "h3g2",
+   "f2d1",
+   "a1d1"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 98,
+  "title": "Mikhail Tal \u2013 Georgi Tringov, Munich (ol) 1958",
+  "fen": "r3kr2/1p1b1pp1/p1n1p2p/8/4q3/1N6/PPP1BKPP/R2Q1R2 w - - 0 1",
+  "side": "w",
+  "san": [
+   "Qxd7",
+   "Kxd7",
+   "Nc5",
+   "Ke7",
+   "Nxe4"
+  ],
+  "uci": [
+   "d1d7",
+   "e8d7",
+   "b3c5",
+   "d7e7",
+   "c5e4"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 99,
+  "title": "Hector Rossetto \u2013 Mikhail Tal, Portoroz 1958",
+  "fen": "4r1k1/5p1p/2Qb2p1/3P4/6Pn/2N1B2P/1P3P1q/3R1K2 b - - 0 1",
+  "side": "b",
+  "san": [
+   "Rxe3",
+   "fxe3",
+   "Qg2",
+   "Ke1",
+   "Nf3"
+  ],
+  "uci": [
+   "e8e3",
+   "f2e3",
+   "h2g2",
+   "f1e1",
+   "h4f3"
+  ],
+  "mate": true,
+  "note": ""
+ },
+ {
+  "num": 100,
+  "title": "Mikhail Tal \u2013 Pal Benko, Amsterdam 1964",
+  "fen": "r1b1k2r/1p3pp1/p3pn2/2p1q1N1/8/1B2P3/PPP1Q2P/2KR3R w - - 0 1",
+  "side": "w",
+  "san": [
+   "Rd8",
+   "Ke7",
+   "Nxf7"
+  ],
+  "uci": [
+   "d1d8",
+   "e8e7",
+   "g5f7"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 101,
+  "title": "Mikhail Tal \u2013 Naum Levin, Poti 1970",
+  "fen": "6k1/1pqrnp2/3p2p1/2pn2b1/P1Q3Pp/2B4P/1PP1RP2/4R1K1 w - - 0 1",
+  "side": "w",
+  "san": [
+   "Qxd5",
+   "Nxd5",
+   "Re8",
+   "Kh7",
+   "Rh8"
+  ],
+  "uci": [
+   "c4d5",
+   "e7d5",
+   "e2e8",
+   "g8h7",
+   "e8h8"
+  ],
+  "mate": true,
+  "note": ""
+ },
+ {
+  "num": 102,
+  "title": "Anatoly Shmit \u2013 Mikhail Tal, Riga 1971",
+  "fen": "6k1/1p3pp1/p7/P2n1PQ1/8/8/1r3r1P/3R3K b - - 0 1",
+  "side": "b",
+  "san": [
+   "Rxh2",
+   "Kg1",
+   "Rbg2",
+   "Qxg2",
+   "Rxg2",
+   "Kxg2",
+   "Ne3",
+   "Kf3",
+   "Nxd1"
+  ],
+  "uci": [
+   "f2h2",
+   "h1g1",
+   "b2g2",
+   "g5g2",
+   "h2g2",
+   "g1g2",
+   "d5e3",
+   "g2f3",
+   "e3d1"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 103,
+  "title": "Mikhail Tal \u2013 Nino Kirov, Novi Sad 1974",
+  "fen": "1r4k1/2qpn1pp/p1p1pr2/2b5/2P2P2/3B4/PP4PP/R1BQ1R1K w - - 0 1",
+  "side": "w",
+  "san": [
+   "Bxh7",
+   "Kxh7",
+   "Qh5",
+   "Rh6",
+   "Qxc5"
+  ],
+  "uci": [
+   "d3h7",
+   "g8h7",
+   "d1h5",
+   "f6h6",
+   "h5c5"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 104,
+  "title": "Mikhail Tal \u2013 Yrjo Rantanen, Tallinn 1979",
+  "fen": "1rq1r2k/5Rbp/p2p1p1B/2p1p3/2P1P2Q/1P6/P5PP/3b2K1 w - - 0 1",
+  "side": "w",
+  "san": [
+   "Bxg7",
+   "Kg8",
+   "Bh8",
+   "Kxf7",
+   "Qxf6",
+   "Kg8",
+   "Qg7"
+  ],
+  "uci": [
+   "h6g7",
+   "h8g8",
+   "g7h8",
+   "g8f7",
+   "h4f6",
+   "f7g8",
+   "f6g7"
+  ],
+  "mate": true,
+  "note": ""
+ },
+ {
+  "num": 105,
+  "title": "Mikhail Tal \u2013 Karen Grigorian, Yerevan 1980",
+  "fen": "5bk1/p2Q1p2/q4p2/4r2p/3pr3/8/PPRRNPPP/5K2 b - - 0 1",
+  "side": "b",
+  "san": [
+   "Rxe2",
+   "Rxe2",
+   "d3",
+   "Rxe5",
+   "Bb4"
+  ],
+  "uci": [
+   "e4e2",
+   "d2e2",
+   "d4d3",
+   "e2e5",
+   "f8b4"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 106,
+  "title": "Eduard Meduna \u2013 Mikhail Tal, Sochi 1986",
+  "fen": "6k1/q4pp1/4p2p/1p1r4/1PpPQ3/r1P1R1P1/4RP1P/6K1 b - - 0 1",
+  "side": "b",
+  "san": [
+   "Rxc3",
+   "Rxc3",
+   "Qa1",
+   "Kg2",
+   "Qxc3"
+  ],
+  "uci": [
+   "a3c3",
+   "e3c3",
+   "a7a1",
+   "g1g2",
+   "a1c3"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 107,
+  "title": "Mikhail Tal \u2013 M. Conway, Boston (simul) 1988",
+  "fen": "r2qk2r/pp1n1ppb/2pbpn1p/4N3/2BP1P1P/6N1/PPP1Q1P1/R1B1K2R w - - 0 1",
+  "side": "w",
+  "san": [
+   "Nxf7",
+   "Kxf7",
+   "Qxe6",
+   "Kf8",
+   "Qf7"
+  ],
+  "uci": [
+   "e5f7",
+   "e8f7",
+   "e2e6",
+   "f7f8",
+   "e6f7"
+  ],
+  "mate": true,
+  "note": ""
+ },
+ {
+  "num": 108,
+  "title": "Soenke Maus \u2013 Mikhail Tal, Germany 1990",
+  "fen": "1r4k1/5n1p/5qp1/1p6/3Q4/1P4PP/P3rPB1/R2R2K1 b - - 0 1",
+  "side": "b",
+  "san": [
+   "Re1",
+   "Kh2",
+   "Qxd4"
+  ],
+  "uci": [
+   "e2e1",
+   "g1h2",
+   "f6d4"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 109,
+  "title": "Tigran Petrosian \u2013 Alexander Konstantinopolsky, Moscow 1947",
+  "fen": "r3r1k1/1p5p/p1pqn1p1/3p1p2/PP1P1P2/1Q1RP3/4B1PP/1R4K1 b - - 0 1",
+  "side": "b",
+  "san": [
+   "Nxf4",
+   "exf4",
+   "Rxe2"
+  ],
+  "uci": [
+   "e6f4",
+   "e3f4",
+   "e8e2"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 110,
+  "title": "Tigran Petrosian \u2013 Genrikh Kasparian, Tbilisi 1949",
+  "fen": "3r2k1/p2r1p2/4b1p1/qPp1R2p/P1p4P/8/5PP1/Q3RBK1 w - - 0 1",
+  "side": "w",
+  "san": [
+   "Bxc4"
+  ],
+  "uci": [
+   "f1c4"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 111,
+  "title": "Tigran Petrosian \u2013 Efim Geller, Moscow 1950",
+  "fen": "3r2k1/5qpp/pp2r3/2p2b2/nPPp1PP1/P4Q2/3N3P/R3RBK1 b - - 0 1",
+  "side": "b",
+  "san": [
+   "Bxg4",
+   "Qxg4",
+   "Rg6"
+  ],
+  "uci": [
+   "f5g4",
+   "f3g4",
+   "e6g6"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 112,
+  "title": "Abram Poliak \u2013 Tigran Petrosian, Moscow 1951",
+  "fen": "6k1/1q1rbpp1/7p/1p1p1P2/1P2p1P1/P1Q5/4B2P/3R2K1 b - - 0 1",
+  "side": "b",
+  "san": [
+   "d4",
+   "Rxd4",
+   "Qb6"
+  ],
+  "uci": [
+   "d5d4",
+   "d1d4",
+   "b7b6"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 113,
+  "title": "Tigran Petrosian \u2013 A. Koliakov, Moscow 1951",
+  "fen": "2r1b1k1/r1N2p1p/1p2p1pn/p2pP3/1b1P2P1/1P3N1P/P1R2P2/2R2BK1 w - - 0 1",
+  "side": "w",
+  "san": [
+   "Nxd5",
+   "Rd8",
+   "Nf6",
+   "Kf8"
+  ],
+  "uci": [
+   "c7d5",
+   "c8d8",
+   "d5f6",
+   "g8f8"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 114,
+  "title": "Tigran Petrosian \u2013 Gedeon Barcza, Saltsjobaden 1952",
+  "fen": "r4rk1/2n1q2p/b1n1p1p1/pp1pPpN1/P1pP1N1P/2P3P1/1P3PB1/R2QR1K1 w - - 0 1",
+  "side": "w",
+  "san": [
+   "Nfxe6",
+   "Nxe6",
+   "Bxd5"
+  ],
+  "uci": [
+   "f4e6",
+   "c7e6",
+   "g2d5"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 115,
+  "title": "Iivo Nei \u2013 Tigran Petrosian, Moscow 1960",
+  "fen": "3r1n1k/3P3p/pp3q2/2pQp3/P1P3B1/3b2R1/1P5P/6K1 w - - 0 1",
+  "side": "w",
+  "san": [
+   "Qg8",
+   "Kxg8",
+   "Be6",
+   "Kh8",
+   "Rg8"
+  ],
+  "uci": [
+   "d5g8",
+   "h8g8",
+   "g4e6",
+   "g8h8",
+   "g3g8"
+  ],
+  "mate": true,
+  "note": ""
+ },
+ {
+  "num": 116,
+  "title": "Tigran Petrosian \u2013 Boris Spassky, Moscow (10) 1966",
+  "fen": "6k1/5r1p/p2N4/nppP2q1/2P5/1P2N3/PQ5P/7K w - - 0 1",
+  "side": "w",
+  "san": [
+   "Qh8",
+   "Kxh8",
+   "Nxf7",
+   "Kg7",
+   "Nxg5"
+  ],
+  "uci": [
+   "b2h8",
+   "g8h8",
+   "d6f7",
+   "h8g7",
+   "f7g5"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 117,
+  "title": "Tigran Petrosian \u2013 Dragoslav Tomic, Vinkovci 1970",
+  "fen": "Q7/2r2rpk/2p4p/7N/3PpN2/1p2P3/1K4R1/5q2 w - - 0 1",
+  "side": "w",
+  "san": [
+   "Rxg7",
+   "Rxg7",
+   "Nf6"
+  ],
+  "uci": [
+   "g2g7",
+   "f7g7",
+   "h5f6"
+  ],
+  "mate": true,
+  "note": ""
+ },
+ {
+  "num": 118,
+  "title": "Dragoljub Janosevic \u2013 Tigran Petrosian, Lone Pine 1978",
+  "fen": "6rk/p3p2p/1p2Pp2/2p2P2/2P1nBr1/1P6/P6P/3R1R1K b - - 0 1",
+  "side": "b",
+  "san": [
+   "Rg1",
+   "Rxg1",
+   "Nf2"
+  ],
+  "uci": [
+   "g4g1",
+   "f1g1",
+   "e4f2"
+  ],
+  "mate": true,
+  "note": ""
+ },
+ {
+  "num": 119,
+  "title": "Tigran Petrosian \u2013 Borislav Ivkov, Teslic 1979",
+  "fen": "8/pr1r3p/6p1/2p1pk2/3b2N1/1P4P1/P2R1PKP/4R3 w - - 0 1",
+  "side": "w",
+  "san": [
+   "Rxd4",
+   "Rxd4",
+   "Rxe5",
+   "Kxg4",
+   "f3"
+  ],
+  "uci": [
+   "d2d4",
+   "d7d4",
+   "e1e5",
+   "f5g4",
+   "f2f3"
+  ],
+  "mate": true,
+  "note": ""
+ },
+ {
+  "num": 120,
+  "title": "Tigran Petrosian \u2013 Ljubomir Ljubojevic, Niksic 1983",
+  "fen": "r5k1/pp1b2pp/4q3/n7/3Rp3/P7/5QPP/2B2RK1 w - - 0 1",
+  "side": "w",
+  "san": [
+   "Rxe4",
+   "Qxe4",
+   "Qf7",
+   "Kh8",
+   "Qf8",
+   "Rxf8",
+   "Rxf8"
+  ],
+  "uci": [
+   "d4e4",
+   "e6e4",
+   "f2f7",
+   "g8h8",
+   "f7f8",
+   "a8f8",
+   "f1f8"
+  ],
+  "mate": true,
+  "note": ""
+ },
+ {
+  "num": 121,
+  "title": "John Spencer Purdy \u2013 Boris Spassky, Antwerp 1955",
+  "fen": "r1bq1rk1/pp2ppbp/2n3p1/2pn4/3p1P2/NP2PN2/PBPPB1PP/3RQRK1 b - - 0 1",
+  "side": "b",
+  "san": [
+   "d3",
+   "Bxg7",
+   "dxe2"
+  ],
+  "uci": [
+   "d4d3",
+   "b2g7",
+   "d3e2"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 122,
+  "title": "Yuri Averbakh \u2013 Boris Spassky, Moscow 1961",
+  "fen": "8/4r1k1/4qp2/1p6/3R4/P1N2QPp/1PP2K1P/4r3 b - - 0 1",
+  "side": "b",
+  "san": [
+   "Rf1",
+   "Kxf1",
+   "Qe1"
+  ],
+  "uci": [
+   "e1f1",
+   "f2f1",
+   "e6e1"
+  ],
+  "mate": true,
+  "note": ""
+ },
+ {
+  "num": 123,
+  "title": "Boris Spassky \u2013 Mikhail Shofman, Leningrad 1962",
+  "fen": "2kr3r/pbpq4/1p5p/4PpP1/P2p4/2P2Q2/2P2P2/R1B1KB1R w - - 0 1",
+  "side": "w",
+  "san": [
+   "Ba6",
+   "Bxa6",
+   "Qa8"
+  ],
+  "uci": [
+   "f1a6",
+   "b7a6",
+   "f3a8"
+  ],
+  "mate": true,
+  "note": ""
+ },
+ {
+  "num": 124,
+  "title": "Boris Spassky \u2013 Alexander Korelov, Yerevan 1962",
+  "fen": "8/4r1p1/p2k1p1p/1bNp3P/3P1K2/2P2P2/6P1/1R6 w - - 0 1",
+  "side": "w",
+  "san": [
+   "Nxa6",
+   "Bxa6",
+   "Rb6",
+   "Kd7",
+   "Rxa6"
+  ],
+  "uci": [
+   "c5a6",
+   "b5a6",
+   "b1b6",
+   "d6d7",
+   "b6a6"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 125,
+  "title": "Boris Spassky \u2013 Zvonko Vranesic, Amsterdam 1964",
+  "fen": "4kb1r/1br4p/p3p1p1/1p3R2/1n2p3/PNN1B3/1PP3PP/2R3K1 w - - 0 1",
+  "side": "w",
+  "san": [
+   "Rxf8",
+   "Rxf8",
+   "axb4"
+  ],
+  "uci": [
+   "f5f8",
+   "h8f8",
+   "a3b4"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 126,
+  "title": "Borislav Ivkov \u2013 Boris Spassky, Santa Monica 1966",
+  "fen": "8/4k1p1/1p2pp1p/p6P/2n1PN2/4qPP1/1P4K1/3Q4 b - - 0 1",
+  "side": "b",
+  "san": [
+   "Qxf4",
+   "gxf4",
+   "Ne3",
+   "Kg3",
+   "Nxd1"
+  ],
+  "uci": [
+   "e3f4",
+   "g3f4",
+   "c4e3",
+   "g2g3",
+   "e3d1"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 127,
+  "title": "Boris Spassky \u2013 Viktor Korchnoi, Kiev 1968",
+  "fen": "8/5r1k/p3Npp1/4p3/3nP3/4QP2/PP2q1P1/1KR5 w - - 0 1",
+  "side": "w",
+  "san": [
+   "Qh6",
+   "Kxh6",
+   "Rh1"
+  ],
+  "uci": [
+   "e3h6",
+   "h7h6",
+   "c1h1"
+  ],
+  "mate": true,
+  "note": ""
+ },
+ {
+  "num": 128,
+  "title": "Robert Hartoch \u2013 Boris Spassky, Amsterdam 1970",
+  "fen": "3Rb3/6kp/6p1/3P1p2/3q4/Q5PP/P1r1r1B1/6RK b - - 0 1",
+  "side": "b",
+  "san": [
+   "Qxg1",
+   "Kxg1",
+   "Rxg2",
+   "Kh1",
+   "Rh2",
+   "Kg1",
+   "Rcg2",
+   "Kf1",
+   "Bb5",
+   "Ke1",
+   "Rh1"
+  ],
+  "uci": [
+   "d4g1",
+   "h1g1",
+   "e2g2",
+   "g1h1",
+   "g2h2",
+   "h1g1",
+   "c2g2",
+   "g1f1",
+   "e8b5",
+   "f1e1",
+   "h2h1"
+  ],
+  "mate": true,
+  "note": ""
+ },
+ {
+  "num": 129,
+  "title": "Boris Spassky \u2013 Lajos Portisch, Geneva 1977",
+  "fen": "2r2nk1/p2q1pp1/1p2b2p/3p4/3P1P2/4R1P1/PP1Q3P/1B2R1K1 w - - 0 1",
+  "side": "w",
+  "san": [
+   "f5",
+   "Bxf5",
+   "Re7"
+  ],
+  "uci": [
+   "f4f5",
+   "e6f5",
+   "e3e7"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 130,
+  "title": "Boris Spassky \u2013 A. Hoffmann, Lugano 1982",
+  "fen": "b2r4/p4Brk/1pqp1Qp1/2p2pPp/5P2/3P4/PP5P/2B1RRK1 w - - 0 1",
+  "side": "w",
+  "san": [
+   "Bxg6",
+   "Rxg6",
+   "Re7",
+   "Kg8",
+   "Qxg6",
+   "Kh8",
+   "Qh7"
+  ],
+  "uci": [
+   "f7g6",
+   "g7g6",
+   "e1e7",
+   "h7g8",
+   "f6g6",
+   "g8h8",
+   "g6h7"
+  ],
+  "mate": true,
+  "note": ""
+ },
+ {
+  "num": 131,
+  "title": "Boris Spassky \u2013 Andreas Dueckstein, Zurich 1984",
+  "fen": "2kn3r/pp1b4/2n1p1p1/q2pP1P1/2pN1P2/P1P3K1/2PB4/R2Q3B b - - 0 1",
+  "side": "b",
+  "san": [
+   "Rxh1",
+   "Qxh1",
+   "Nxd4",
+   "cxd4",
+   "Qxd2"
+  ],
+  "uci": [
+   "h8h1",
+   "d1h1",
+   "c6d4",
+   "c3d4",
+   "a5d2"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 132,
+  "title": "Zoltan Ribli \u2013 Boris Spassky, Montpellier 1985",
+  "fen": "7k/8/7P/6K1/6Q1/6P1/7q/8 b - - 0 1",
+  "side": "b",
+  "san": [
+   "Qxh6",
+   "Kxh6"
+  ],
+  "uci": [
+   "h2h6",
+   "g5h6"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 133,
+  "title": "Boris Spassky \u2013 Marc Santo-Roman, Montpellier 1991",
+  "fen": "r4rk1/pp5p/2pp4/2n3q1/2b2p1R/2N3P1/PP1QPPB1/2KR4 b - - 0 1",
+  "side": "b",
+  "san": [
+   "Bxa2",
+   "Nxa2",
+   "Nb3"
+  ],
+  "uci": [
+   "c4a2",
+   "c3a2",
+   "c5b3"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 134,
+  "title": "Robert Fischer \u2013 J.S. Bennett, USA 1957",
+  "fen": "2q4k/p6p/6p1/5p2/5P1P/1Bb2QP1/Pr6/3R2K1 w - - 0 1",
+  "side": "w",
+  "san": [
+   "Rd8",
+   "Qxd8",
+   "Qxc3",
+   "Qf6",
+   "Qxf6"
+  ],
+  "uci": [
+   "d1d8",
+   "c8d8",
+   "f3c3",
+   "d8f6",
+   "c3f6"
+  ],
+  "mate": true,
+  "note": ""
+ },
+ {
+  "num": 135,
+  "title": "E. Buerger \u2013 Robert Fischer, Milwaukee 1957",
+  "fen": "3r2k1/5rbp/pp3np1/3P4/1B1N1R2/8/P5PP/5RK1 b - - 0 1",
+  "side": "b",
+  "san": [
+   "Nxd5",
+   "Ne6",
+   "Bd4",
+   "Kh1",
+   "Nxb4"
+  ],
+  "uci": [
+   "f6d5",
+   "d4e6",
+   "g7d4",
+   "g1h1",
+   "d5b4"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 136,
+  "title": "Theodor Ghitescu \u2013 Robert Fischer, Leipzig (ol) 1960",
+  "fen": "r1bqr1k1/p1p2ppp/3b1n2/2P3B1/8/2NQ1N2/PP3PPP/R4RK1 b - - 0 1",
+  "side": "b",
+  "san": [
+   "Bxh2"
+  ],
+  "uci": [
+   "d6h2"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 137,
+  "title": "Samuel Reshevsky \u2013 Robert Fischer, Los Angeles 1961",
+  "fen": "r4rk1/2p3b1/3p2qp/p1PPp3/4Rn2/P5Q1/3B1NPP/2R3K1 b - - 0 1",
+  "side": "b",
+  "san": [
+   "Qxe4",
+   "Nxe4",
+   "Ne2",
+   "Kh1",
+   "Nxg3"
+  ],
+  "uci": [
+   "g6e4",
+   "f2e4",
+   "f4e2",
+   "g1h1",
+   "e2g3"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 138,
+  "title": "Robert Fischer \u2013 S. Purevzhav, Varna (ol) 1962",
+  "fen": "2rq1rk1/pp3pb1/3p2pB/n4P2/4pP2/1BNQ4/PKP3P1/3R3R w - - 0 1",
+  "side": "w",
+  "san": [
+   "Bxg7",
+   "exd3",
+   "Ne4",
+   "dxc2",
+   "Rh8"
+  ],
+  "uci": [
+   "h6g7",
+   "e4d3",
+   "c3e4",
+   "d3c2",
+   "h1h8"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 139,
+  "title": "Mario Bertok \u2013 Robert Fischer, Stockholm 1962",
+  "fen": "rr4k1/1q3p2/4b2p/p2n2p1/2B5/Q3P3/PP1R1PPP/3R2K1 b - - 0 1",
+  "side": "b",
+  "san": [
+   "Nxe3",
+   "Qxe3",
+   "Qxg2"
+  ],
+  "uci": [
+   "d5e3",
+   "a3e3",
+   "b7g2"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 140,
+  "title": "Robert Fischer \u2013 John Fuller, Bay City 1963",
+  "fen": "3r1rk1/ppp1qpp1/2p1b2p/4P3/3nNQ1P/5N2/PPP2PP1/R4RK1 w - - 0 1",
+  "side": "w",
+  "san": [
+   "Nxd4",
+   "Rxd4",
+   "Nf6",
+   "Qxf6",
+   "Qxd4"
+  ],
+  "uci": [
+   "f3d4",
+   "d8d4",
+   "e4f6",
+   "e7f6",
+   "f4d4"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 141,
+  "title": "Robert Fischer \u2013 J. Richburg, Detroit (simul) 1964",
+  "fen": "2brrbk1/2q2p1p/p4np1/1ppPp3/4P3/BP2N1P1/P3QPBP/2RR2K1 w - - 0 1",
+  "side": "w",
+  "san": [
+   "Bxc5",
+   "Bxc5",
+   "b4"
+  ],
+  "uci": [
+   "a3c5",
+   "f8c5",
+   "b3b4"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 142,
+  "title": "Robert Fischer \u2013 Robert Byrne, New York 1965",
+  "fen": "r4rk1/ppp1bppp/2N2n2/7q/6b1/2P5/PP1NBPPP/R1B1QRK1 b - - 0 1",
+  "side": "b",
+  "san": [
+   "Bd6",
+   "Bxg4"
+  ],
+  "uci": [
+   "e7d6",
+   "e2g4"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 143,
+  "title": "Svetozar Gligoric \u2013 Robert Fischer, Zagreb 1970",
+  "fen": "r1nq1n2/3b2k1/p2p1p1R/Pp1Pp1p1/1Pp1P1P1/2P1BPN1/2BQ2K1/8 w - - 0 1",
+  "side": "w",
+  "san": [
+   "Rxf6",
+   "Qxf6",
+   "Bxg5"
+  ],
+  "uci": [
+   "h6f6",
+   "d8f6",
+   "e3g5"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 144,
+  "title": "Samuel Reshevsky \u2013 Robert Fischer, Palma de Mallorca 1970",
+  "fen": "4rbk1/3Q1ppp/3p4/3P4/5q2/B7/P5PP/5RK1 b - - 0 1",
+  "side": "b",
+  "san": [
+   "Qd4",
+   "Kh1",
+   "Re1"
+  ],
+  "uci": [
+   "f4d4",
+   "g1h1",
+   "e8e1"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 145,
+  "title": "Svetozar Gligoric \u2013 Robert Fischer, Palma de Mallorca 1970",
+  "fen": "r1b5/5pk1/1p1p3p/3Pq1p1/PQ2Pn2/5P2/5RPP/3R3K b - - 0 1",
+  "side": "b",
+  "san": [
+   "Nd3",
+   "Qxb6",
+   "Qa1"
+  ],
+  "uci": [
+   "f4d3",
+   "b4b6",
+   "e5a1"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 146,
+  "title": "Vladimir Peresipkin \u2013 Anatoly Karpov, Rostov on Don 1971",
+  "fen": "6rk/7p/p2Q4/1p2r3/8/4NP1q/PPP4P/5R1K b - - 0 1",
+  "side": "b",
+  "san": [
+   "Qxh2",
+   "Kxh2",
+   "Rh5"
+  ],
+  "uci": [
+   "h3h2",
+   "h1h2",
+   "e5h5"
+  ],
+  "mate": true,
+  "note": ""
+ },
+ {
+  "num": 147,
+  "title": "Anatoly Karpov \u2013 Michael Franklin, Hastings 1972",
+  "fen": "1r2b1k1/R4nqp/4p3/1pR5/1P1P1r2/5N2/1Q2B1P1/6K1 w - - 0 1",
+  "side": "w",
+  "san": [
+   "Rg5",
+   "Qxg5",
+   "Nxg5"
+  ],
+  "uci": [
+   "c5g5",
+   "g7g5",
+   "f3g5"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 148,
+  "title": "Ilkka Saren \u2013 Anatoly Karpov, Skopje (ol) 1972",
+  "fen": "2rb1qk1/1b4pp/3p4/1P2pr2/2n2PB1/2NQ2P1/P1N4P/R2R2K1 b - - 0 1",
+  "side": "b",
+  "san": [
+   "Bb6",
+   "Kf1",
+   "Rxf4",
+   "gxf4",
+   "Qxf4"
+  ],
+  "uci": [
+   "d8b6",
+   "g1f1",
+   "f5f4",
+   "g3f4",
+   "f8f4"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 149,
+  "title": "Anatoly Karpov \u2013 Viktor Kupreichik, Moscow 1976",
+  "fen": "8/2b2k1p/pp1P3r/2p3p1/6P1/1P2R2P/5P2/6K1 w - - 0 1",
+  "side": "w",
+  "san": [
+   "Re7",
+   "Kf8",
+   "dxc7"
+  ],
+  "uci": [
+   "e3e7",
+   "f7f8",
+   "d6c7"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 150,
+  "title": "Lajos Portisch \u2013 Anatoly Karpov, Moscow 1977",
+  "fen": "r3rnk1/1N3ppp/1p6/p1Pp2q1/8/6P1/PP2PPBP/2R1Q1K1 b - - 0 1",
+  "side": "b",
+  "san": [
+   "Rxe2",
+   "Qxe2",
+   "Qxc1"
+  ],
+  "uci": [
+   "e8e2",
+   "e1e2",
+   "g5c1"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 151,
+  "title": "Anatoly Karpov \u2013 Mark Taimanov, Leningrad 1977",
+  "fen": "8/6k1/1P1p2p1/3Ppn2/3q4/8/6PP/rR2QB1K b - - 0 1",
+  "side": "b",
+  "san": [
+   "Ng3",
+   "hxg3",
+   "Ra8"
+  ],
+  "uci": [
+   "f5g3",
+   "h2g3",
+   "a1a8"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 152,
+  "title": "Viktor Korchnoi \u2013 Anatoly Karpov, Baguio City (17) 1978",
+  "fen": "8/7R/2r5/8/P3n3/8/3nk1PP/R5K1 b - - 0 1",
+  "side": "b",
+  "san": [
+   "Nf3",
+   "gxf3",
+   "Rg6",
+   "Kh1",
+   "Nf2"
+  ],
+  "uci": [
+   "d2f3",
+   "g2f3",
+   "c6g6",
+   "g1h1",
+   "e4f2"
+  ],
+  "mate": true,
+  "note": ""
+ },
+ {
+  "num": 153,
+  "title": "Anatoly Karpov \u2013 Efim Geller, Moscow 1983",
+  "fen": "3rrk2/R4ppB/7p/1p2N1q1/nPbP1p2/2PQ1P2/6PP/4R1K1 w - - 0 1",
+  "side": "w",
+  "san": [
+   "Qxc4",
+   "bxc4",
+   "Rxf7"
+  ],
+  "uci": [
+   "d3c4",
+   "b5c4",
+   "a7f7"
+  ],
+  "mate": true,
+  "note": ""
+ },
+ {
+  "num": 154,
+  "title": "Anatoly Karpov \u2013 Simen Agdestein, Oslo 1984",
+  "fen": "5kr1/5p2/8/1Q1bPp2/8/P5P1/q1rBBK1P/3R4 w - - 0 1",
+  "side": "w",
+  "san": [
+   "Qxd5",
+   "Ke7",
+   "Bh6"
+  ],
+  "uci": [
+   "b5d5",
+   "f8e7",
+   "d2h6"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 155,
+  "title": "Anatoly Karpov \u2013 Anthony Miles, Brussels 1986",
+  "fen": "3rrnk1/1bq2pp1/ppnppb1p/8/2P1PPQ1/1PN2N2/PB4PP/1B1R1R1K w - - 0 1",
+  "side": "w",
+  "san": [
+   "Nd5",
+   "Qe7",
+   "Bxf6",
+   "Qxf6"
+  ],
+  "uci": [
+   "c3d5",
+   "c7e7",
+   "b2f6",
+   "e7f6"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 156,
+  "title": "Anatoly Karpov \u2013 Viktor Gavrikov, Moscow 1988",
+  "fen": "1n3rk1/p2pQpp1/4q2p/1r6/4B3/4P1P1/P4P1P/2RR2K1 w - - 0 1",
+  "side": "w",
+  "san": [
+   "Bh7",
+   "Kxh7",
+   "Qxf8"
+  ],
+  "uci": [
+   "e4h7",
+   "g8h7",
+   "e7f8"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 157,
+  "title": "Anatoly Karpov \u2013 Nigel Short, Linares (7) 1992",
+  "fen": "4R3/p4pk1/5qpp/1PnP4/3Q3P/6P1/r1r1BPK1/3R4 w - - 0 1",
+  "side": "w",
+  "san": [
+   "Rg8",
+   "Kxg8",
+   "Qxf6"
+  ],
+  "uci": [
+   "e8g8",
+   "g7g8",
+   "d4f6"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 158,
+  "title": "Alexander Chernin \u2013 Anatoly Karpov, Tilburg 1992",
+  "fen": "4rrk1/1p1n1pb1/2ppq1p1/p3p1Bp/P1P1P2P/2NP2P1/1P2QPK1/3R1R2 w - - 0 1",
+  "side": "w",
+  "san": [
+   "Nd5",
+   "Nc5"
+  ],
+  "uci": [
+   "c3d5",
+   "d7c5"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 159,
+  "title": "Anatoly Karpov \u2013 Valery Salov, Linares 1993",
+  "fen": "r3rbk1/1b3Npp/1q1p2n1/2pP4/5R2/1PN3Q1/4P1BP/5R1K w - - 0 1",
+  "side": "w",
+  "san": [
+   "Qxg6",
+   "hxg6",
+   "Rh4"
+  ],
+  "uci": [
+   "g3g6",
+   "h7g6",
+   "f4h4"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 160,
+  "title": "Anatoly Karpov \u2013 Loek van Wely, Monte Carlo 1997",
+  "fen": "5nk1/1b1qQpp1/p3p3/3pP1N1/3P3P/1p1B4/1P3PP1/6K1 w - - 0 1",
+  "side": "w",
+  "san": [
+   "Bh7",
+   "Nxh7",
+   "Qf8"
+  ],
+  "uci": [
+   "d3h7",
+   "f8h7",
+   "e7f8"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 161,
+  "title": "Anatoly Karpov \u2013 Eric Lobron, Frankfurt 1997",
+  "fen": "4r2k/3n2bB/2p1NqQ1/2Pp4/5B2/r6P/5PP1/4R1K1 b - - 0 1",
+  "side": "b",
+  "san": [
+   "Rxe6",
+   "Rxe6",
+   "Ra1",
+   "Kh2",
+   "Qxf4"
+  ],
+  "uci": [
+   "e8e6",
+   "e1e6",
+   "a3a1",
+   "g1h2",
+   "f6f4"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 162,
+  "title": "Anatoly Karpov \u2013 Mikhail Gurevich, Cap d\u2019Agde 2000",
+  "fen": "2b4k/p3q2p/2p1p3/2PpPpr1/3P3Q/4P2B/3b1B1P/R6K b - - 0 1",
+  "side": "b",
+  "san": [
+   "Bxe3",
+   "Bxe3",
+   "Rg1",
+   "Rxg1",
+   "Qxh4",
+   "Bg5",
+   "Qe4",
+   "Bg2",
+   "Qxd4"
+  ],
+  "uci": [
+   "d2e3",
+   "f2e3",
+   "g5g1",
+   "a1g1",
+   "e7h4",
+   "e3g5",
+   "h4e4",
+   "h3g2",
+   "e4d4"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 163,
+  "title": "Anatoly Karpov \u2013 Alexei Shirov, Bastia (rapid) 2003",
+  "fen": "7r/3b1pk1/2p2qp1/8/1P1bNP2/r2B4/3Q2PP/2R2R1K b - - 0 1",
+  "side": "b",
+  "san": [
+   "Rxh2",
+   "Kxh2",
+   "Qh4"
+  ],
+  "uci": [
+   "h8h2",
+   "h1h2",
+   "f6h4"
+  ],
+  "mate": true,
+  "note": ""
+ },
+ {
+  "num": 164,
+  "title": "Andrei Istratescu \u2013 Anatoly Karpov, Bucharest (rapid) 2005",
+  "fen": "1r1r4/5ppk/1p5p/2b1Pp1Q/8/q7/3B1PPP/2RR2K1 b - - 0 1",
+  "side": "b",
+  "san": [
+   "Rxd2",
+   "Rxd2",
+   "Qxc1"
+  ],
+  "uci": [
+   "d8d2",
+   "d1d2",
+   "a3c1"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 165,
+  "title": "Anatoly Karpov \u2013 Alexei Shirov, Tallinn (rapid) 2006",
+  "fen": "4kr2/p1Bbpp2/1p4p1/n6p/2B1P2P/2K2P2/P2R2P1/8 w - - 0 1",
+  "side": "w",
+  "san": [
+   "Bb5",
+   "Bxb5",
+   "Rd8"
+  ],
+  "uci": [
+   "c4b5",
+   "d7b5",
+   "d2d8"
+  ],
+  "mate": true,
+  "note": ""
+ },
+ {
+  "num": 166,
+  "title": "Anatoly Karpov \u2013 Evgenij Agrest, Tallinn (rapid) 2006",
+  "fen": "2n2k2/2b2pp1/2p1pnp1/2Pp2N1/3P1PP1/3BP2P/3BK3/8 w - - 0 1",
+  "side": "w",
+  "san": [
+   "Bxg6",
+   "Bxf4",
+   "Nxe6",
+   "Ke7",
+   "Nc7"
+  ],
+  "uci": [
+   "d3g6",
+   "c7f4",
+   "g5e6",
+   "f8e7",
+   "e6c7"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 167,
+  "title": "Anatoly Karpov \u2013 Ehsan Ghaem Maghami, Teheran 2009",
+  "fen": "r5k1/pb1p1Rpq/2n1p1Q1/1p2P3/3P2P1/P7/1P1K4/5R2 w - - 0 1",
+  "side": "w",
+  "san": [
+   "Rf8",
+   "Rxf8",
+   "Rxf8",
+   "Kxf8",
+   "Qxh7"
+  ],
+  "uci": [
+   "f7f8",
+   "a8f8",
+   "f1f8",
+   "g8f8",
+   "g6h7"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 168,
+  "title": "Garry Kasparov \u2013 Vladimir Antoshin, Baku 1980",
+  "fen": "1k1r1q1r/2p2ppp/Qp6/3b1N2/8/P5P1/1P3P1P/2R2RK1 w - - 0 1",
+  "side": "w",
+  "san": [
+   "Rxc7",
+   "Qe7",
+   "Qa7"
+  ],
+  "uci": [
+   "c1c7",
+   "f8e7",
+   "a6a7"
+  ],
+  "mate": true,
+  "note": ""
+ },
+ {
+  "num": 169,
+  "title": "Vladimir Tukmakov \u2013 Garry Kasparov, Frunze 1981",
+  "fen": "6k1/4qp2/1B4pp/2R1b3/P2Nb3/1P2Q3/r4PPP/6K1 b - - 0 1",
+  "side": "b",
+  "san": [
+   "Qxc5"
+  ],
+  "uci": [
+   "e7c5"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 170,
+  "title": "Garry Kasparov \u2013 Comp Mephisto 68000, Hamburg (simul) 1985",
+  "fen": "R3n1k1/7p/3prppB/1p2p3/1P2P2Q/7P/5PPK/1q6 w - - 0 1",
+  "side": "w",
+  "san": [
+   "Rxe8",
+   "Rxe8",
+   "Qxf6"
+  ],
+  "uci": [
+   "a8e8",
+   "e6e8",
+   "h4f6"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 171,
+  "title": "Lajos Portisch \u2013 Garry Kasparov, Linares 1990",
+  "fen": "2rr4/pp4kp/6p1/3nNp2/2B5/2n3P1/P2R1PKP/R7 b - - 0 1",
+  "side": "b",
+  "san": [
+   "Ne3"
+  ],
+  "uci": [
+   "d5e3"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 172,
+  "title": "Garry Kasparov \u2013 Matthias Wahls, Baden-Baden 1992",
+  "fen": "5rk1/ppr2Npp/2q1Pp2/3n4/8/6Q1/P5PP/3R1R1K w - - 0 1",
+  "side": "w",
+  "san": [
+   "Rxd5",
+   "Qxd5",
+   "Qxc7"
+  ],
+  "uci": [
+   "d1d5",
+   "c6d5",
+   "g3c7"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 173,
+  "title": "Garry Kasparov \u2013 Jacek Dubiel, Katowice (simul) 1993",
+  "fen": "r7/5kpp/2p1pq2/1bP2p2/p4Q2/5BP1/PP3P1P/4R1K1 w - - 0 1",
+  "side": "w",
+  "san": [
+   "Bxc6",
+   "Bxc6",
+   "Qc7",
+   "Qe7",
+   "Qxc6"
+  ],
+  "uci": [
+   "f3c6",
+   "b5c6",
+   "f4c7",
+   "f6e7",
+   "c7c6"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 174,
+  "title": "Yannick Pelletier \u2013 Garry Kasparov, Zurich 2001",
+  "fen": "8/1p3pkp/pb2p1p1/8/4P2P/1N4P1/P1R1KP2/7r b - - 0 1",
+  "side": "b",
+  "san": [
+   "Bxf2",
+   "Kxf2",
+   "Rh2"
+  ],
+  "uci": [
+   "b6f2",
+   "e2f2",
+   "h1h2"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 175,
+  "title": "Garry Kasparov \u2013 Alexei Shirov, Astana 2001",
+  "fen": "2r5/pp1b4/4p3/3pPk2/5P2/8/1K6/3R2R1 w - - 0 1",
+  "side": "w",
+  "san": [
+   "Rd4"
+  ],
+  "uci": [
+   "d1d4"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 176,
+  "title": "Ashot Anastasian \u2013 Alexander Khalifman, Minsk 1986",
+  "fen": "r2r2k1/1p1n1bpp/1pp1pp2/8/Pb1PP1P1/1BNRBP1P/1P3K2/2R5 b - - 0 1",
+  "side": "b",
+  "san": [
+   "Nc5",
+   "dxc5",
+   "Rxd3"
+  ],
+  "uci": [
+   "d7c5",
+   "d4c5",
+   "d8d3"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 177,
+  "title": "Jaan Ehlvest \u2013 Alexander Khalifman, Rakvere 1993",
+  "fen": "8/1R3pbp/4p1k1/5p2/8/2N2P2/1P1r1P1P/4K3 b - - 0 1",
+  "side": "b",
+  "san": [
+   "Rxb2",
+   "Rxb2",
+   "Bxc3"
+  ],
+  "uci": [
+   "d2b2",
+   "b7b2",
+   "g7c3"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 178,
+  "title": "Alexander Khalifman \u2013 Nukhim Rashkovsky, Moscow 1995",
+  "fen": "5k1r/ppq3b1/8/3Pp2p/3n4/7Q/PP3PPP/3RR1K1 w - - 0 1",
+  "side": "w",
+  "san": [
+   "Rxd4",
+   "exd4",
+   "Qf5",
+   "Qf7",
+   "Qc8",
+   "Qe8",
+   "Qxe8"
+  ],
+  "uci": [
+   "d1d4",
+   "e5d4",
+   "h3f5",
+   "c7f7",
+   "f5c8",
+   "f7e8",
+   "c8e8"
+  ],
+  "mate": true,
+  "note": ""
+ },
+ {
+  "num": 179,
+  "title": "Alexander Khalifman \u2013 Gennadi Sosonko, St Petersburg 1997",
+  "fen": "r3qn1k/pp3pp1/2b1p2p/4P1BP/2B3Q1/8/PPP3P1/2K1R3 w - - 0 1",
+  "side": "w",
+  "san": [
+   "Bf6",
+   "gxf6",
+   "exf6"
+  ],
+  "uci": [
+   "g5f6",
+   "g7f6",
+   "e5f6"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 180,
+  "title": "Lenka Ptacnikova \u2013 Alexander Khalifman, Stockholm 1997",
+  "fen": "3r2k1/1b3p1p/pp4p1/4PqP1/3NpP2/1P2Q2P/P6K/2R5 b - - 0 1",
+  "side": "b",
+  "san": [
+   "Rxd4"
+  ],
+  "uci": [
+   "d8d4"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 181,
+  "title": "Alexander Khalifman \u2013 Viktor Kupreichik, Stockholm 1997",
+  "fen": "4r1rk/p3q2p/3p1n1Q/3P4/Pp1n1P2/3BN2R/1PPK1P2/R7 w - - 0 1",
+  "side": "w",
+  "san": [
+   "Qxf6",
+   "Qxf6",
+   "Rxh7"
+  ],
+  "uci": [
+   "h6f6",
+   "e7f6",
+   "h3h7"
+  ],
+  "mate": true,
+  "note": ""
+ },
+ {
+  "num": 182,
+  "title": "Alexander Khalifman \u2013 Christian Gabriel, Bad Wiessee 1998",
+  "fen": "2kr3r/1pq3p1/p1p3Qp/P1n1p3/8/RbN1P1P1/1P2P1BP/5RK1 w - - 0 1",
+  "side": "w",
+  "san": [
+   "Rxb3",
+   "Nxb3",
+   "Qe6",
+   "Kb8",
+   "Qxb3"
+  ],
+  "uci": [
+   "a3b3",
+   "c5b3",
+   "g6e6",
+   "c8b8",
+   "e6b3"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 183,
+  "title": "Roman Slobodjan \u2013 Alexander Khalifman, Germany 1999",
+  "fen": "2rq1rk1/1p4bp/4p1p1/p2p1bP1/P2N4/2PnB3/QP4BP/R5RK b - - 0 1",
+  "side": "b",
+  "san": [
+   "Qxg5",
+   "Bxg5",
+   "Nf2"
+  ],
+  "uci": [
+   "d8g5",
+   "e3g5",
+   "d3f2"
+  ],
+  "mate": true,
+  "note": ""
+ },
+ {
+  "num": 184,
+  "title": "Alexander Khalifman \u2013 Ivan Bukavshin, Moscow 2011",
+  "fen": "2k4r/pp3p2/1np3q1/2Q3p1/3R4/1P2P1P1/P4PB1/6K1 w - - 0 1",
+  "side": "w",
+  "san": [
+   "Bh3"
+  ],
+  "uci": [
+   "g2h3"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 185,
+  "title": "Vladimir Kramnik \u2013 Dmitry Reinderman, Wijk aan Zee (blitz) 1999",
+  "fen": "r1b2rk1/p1q2n1p/6p1/2Ppp3/8/2Q2NPP/P4PB1/1R3RK1 w - - 0 1",
+  "side": "w",
+  "san": [
+   "Nxe5",
+   "Nxe5",
+   "Bxd5"
+  ],
+  "uci": [
+   "f3e5",
+   "f7e5",
+   "g2d5"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 186,
+  "title": "Vladimir Kramnik \u2013 Etienne Bacrot, Moscow (blitz) 2007",
+  "fen": "1r6/RP5p/P1kp4/2n2p2/8/4PKP1/5P1P/8 w - - 0 1",
+  "side": "w",
+  "san": [
+   "Ra8",
+   "Kc7",
+   "a7",
+   "Rxb7",
+   "Rc8"
+  ],
+  "uci": [
+   "a7a8",
+   "c6c7",
+   "a6a7",
+   "b8b7",
+   "a8c8"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 187,
+  "title": "Vladimir Kramnik \u2013 Levon Aronian, Moscow (blitz) 2009",
+  "fen": "r2qk2r/3bb1pp/5p2/1p1Q4/1pNP4/4P3/PB4PP/R4RK1 w - - 0 1",
+  "side": "w",
+  "san": [
+   "Ne5",
+   "Rf8",
+   "Qf7"
+  ],
+  "uci": [
+   "c4e5",
+   "h8f8",
+   "d5f7"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 188,
+  "title": "Vladimir Kramnik \u2013 Anish Giri, Leuven (blitz) 2016",
+  "fen": "r3k1r1/p4p1p/3bpBp1/3p1b2/5P2/3BP2P/PP4P1/1K1R3R w - - 0 1",
+  "side": "w",
+  "san": [
+   "e4",
+   "Bxe4"
+  ],
+  "uci": [
+   "e3e4",
+   "f5e4"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 189,
+  "title": "Viswanathan Anand \u2013 Eric Lobron, Dortmund 1996",
+  "fen": "4r2k/6b1/8/p2R3p/1pP1p1Nq/8/PP3P1P/3Q3K w - - 0 1",
+  "side": "w",
+  "san": [
+   "Nf6",
+   "Qxf6",
+   "Rxh5",
+   "Kg8"
+  ],
+  "uci": [
+   "g4f6",
+   "h4f6",
+   "d5h5",
+   "h8g8"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 190,
+  "title": "Viswanathan Anand \u2013 Ruslan Ponomariov, Mainz 2002",
+  "fen": "2r4k/2q4p/p2bPp2/1p6/6QP/3B4/PPP5/1K4R1 w - - 0 1",
+  "side": "w",
+  "san": [
+   "e7"
+  ],
+  "uci": [
+   "e6e7"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 191,
+  "title": "Viswanathan Anand \u2013 Pascal Charbonneau, Calvia (ol) 2004",
+  "fen": "3n4/2p2pk1/3r2p1/6Np/1P1q3P/4QR2/5PP1/6K1 w - - 0 1",
+  "side": "w",
+  "san": [
+   "Rxf7",
+   "Nxf7",
+   "Ne6",
+   "Rxe6",
+   "Qxd4"
+  ],
+  "uci": [
+   "f3f7",
+   "d8f7",
+   "g5e6",
+   "d6e6",
+   "e3d4"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 192,
+  "title": "Magnus Carlsen \u2013 Viswanathan Anand, Reykjavik (blitz) 2006",
+  "fen": "r1q2rk1/3bpp1p/3p2p1/3P4/Pnn1P3/2N2NP1/1R1Q1PB1/4R1K1 w - - 0 1",
+  "side": "w",
+  "san": [
+   "Qh6",
+   "f6",
+   "Ng5"
+  ],
+  "uci": [
+   "d2h6",
+   "f7f6",
+   "f3g5"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 193,
+  "title": "Roman Skomorokhin \u2013 Viswanathan Anand, Bastia 2014",
+  "fen": "2r2rk1/p4ppp/1p6/2b5/5Pn1/1Q2PR1P/P5P1/R1B1qBK1 b - - 0 1",
+  "side": "b",
+  "san": [
+   "Nxe3"
+  ],
+  "uci": [
+   "g4e3"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 194,
+  "title": "Viswanathan Anand \u2013 Jon Ludvig Hammer, Stavanger 2015",
+  "fen": "5r1k/2p5/5qp1/1Pb1p2p/4B2P/3P2P1/4QPK1/5R2 w - - 0 1",
+  "side": "w",
+  "san": [
+   "Bxg6",
+   "Qxg6",
+   "Qxe5",
+   "Kg8",
+   "Qxc5"
+  ],
+  "uci": [
+   "e4g6",
+   "f6g6",
+   "e2e5",
+   "h8g8",
+   "e5c5"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 195,
+  "title": "Ruslan Ponomariov \u2013 Stuart Conquest, Torshavn 2000",
+  "fen": "2kB2r1/p3R3/q1p3r1/bp2Qp2/2PP3p/1P4P1/P4P2/5K2 w - - 0 1",
+  "side": "w",
+  "san": [
+   "Rc7",
+   "Kb8",
+   "Qe7"
+  ],
+  "uci": [
+   "e7c7",
+   "c8b8",
+   "e5e7"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 196,
+  "title": "Ruslan Ponomariov \u2013 Evgeny Bareev, Moscow (4) 2001",
+  "fen": "1r3k2/2p3Rp/2b5/p1Pp2p1/P2B1pq1/2PB2P1/7P/5RK1 w - - 0 1",
+  "side": "w",
+  "san": [
+   "Rxf4"
+  ],
+  "uci": [
+   "f1f4"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 197,
+  "title": "Boris Grachev \u2013 Ruslan Ponomariov, Moscow (blitz) 2010",
+  "fen": "6k1/5rpp/4Qn2/3p4/1q1P4/1p2P2P/6P1/3B1RK1 w - - 0 1",
+  "side": "w",
+  "san": [
+   "Bh5",
+   "Nxh5",
+   "Qxf7"
+  ],
+  "uci": [
+   "d1h5",
+   "f6h5",
+   "e6f7"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 198,
+  "title": "Ruslan Ponomariov \u2013 Vassily Ivanchuk, Khanty-Mansiysk (2) 2011",
+  "fen": "6rk/7p/8/1p3R2/pN6/P1n2B1P/4brPK/4R3 b - - 0 1",
+  "side": "b",
+  "san": [
+   "Bxf3",
+   "Rxf3",
+   "Rgxg2",
+   "Kh1",
+   "Rh2",
+   "Kg1",
+   "Ne2"
+  ],
+  "uci": [
+   "e2f3",
+   "f5f3",
+   "g8g2",
+   "h2h1",
+   "g2h2",
+   "h1g1",
+   "c3e2"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 199,
+  "title": "Ruslan Ponomariov \u2013 Sergei Rublevsky, Khanty-Mansiysk (blitz) 2013",
+  "fen": "2r3k1/p2b2pp/1pqr4/2p1R3/4P3/P1Q3PP/1P4BK/3R4 w - - 0 1",
+  "side": "w",
+  "san": [
+   "Re7"
+  ],
+  "uci": [
+   "e5e7"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 200,
+  "title": "Rustam Kasimdzhanov \u2013 Dmitry Kaiumov, Tashkent 1993",
+  "fen": "r3r1k1/p2q1pbp/6p1/3Q2B1/8/5P2/PP4PP/R2R2K1 b - - 0 1",
+  "side": "b",
+  "san": [
+   "Re1",
+   "Rxe1",
+   "Qxd5"
+  ],
+  "uci": [
+   "e8e1",
+   "d1e1",
+   "d7d5"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 201,
+  "title": "Rustam Kasimdzhanov \u2013 Eduard Grinshpun, Tashkent 1993",
+  "fen": "3r2k1/pp4qn/3p1ppQ/2pPp3/4P1N1/1P2P2R/1PP3PP/6K1 w - - 0 1",
+  "side": "w",
+  "san": [
+   "Qxh7",
+   "Qxh7",
+   "Nxf6"
+  ],
+  "uci": [
+   "h6h7",
+   "g7h7",
+   "g4f6"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 202,
+  "title": "Andranik Matikozian \u2013 Rustam Kasimdzhanov, Szeged 1994",
+  "fen": "4r2k/p4rp1/1pb3qp/3NB3/2P1Q2n/1P1R4/1P4PP/4R1K1 b - - 0 1",
+  "side": "b",
+  "san": [
+   "Rxe5",
+   "Qxh4",
+   "Qxg2"
+  ],
+  "uci": [
+   "e8e5",
+   "e4h4",
+   "g6g2"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 203,
+  "title": "Rustam Kasimdzhanov \u2013 Y.M.A. Kalandar Khaled, Macau 1996",
+  "fen": "2b3k1/r2r1pp1/p3p2p/1pq1P3/4B2Q/2P5/P4PPP/3RR1K1 w - - 0 1",
+  "side": "w",
+  "san": [
+   "Qd8",
+   "Rxd8",
+   "Bh7"
+  ],
+  "uci": [
+   "h4d8",
+   "d7d8",
+   "e4h7"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 204,
+  "title": "Rustam Kasimdzhanov \u2013 Mohamad Al Modiahki, Teheran 1998",
+  "fen": "2r5/R2b1pk1/3q1bpp/1p1Pp3/4P3/3P3P/1Q1NBPP1/6K1 w - - 0 1",
+  "side": "w",
+  "san": [
+   "Rxd7",
+   "Qxd7",
+   "Bg4",
+   "Qd8",
+   "Bxc8",
+   "Qxc8",
+   "Qxb5"
+  ],
+  "uci": [
+   "a7d7",
+   "d6d7",
+   "e2g4",
+   "d7d8",
+   "g4c8",
+   "d8c8",
+   "b2b5"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 205,
+  "title": "Rustam Kasimdzhanov \u2013 Mikhail Golubev, Germany 2002",
+  "fen": "r6k/7p/1Qp2rpq/p3p3/2B1P3/2B2P1n/P5PK/1R6 w - - 0 1",
+  "side": "w",
+  "san": [
+   "Qb8",
+   "Rxb8",
+   "Rxb8",
+   "Kg7",
+   "Bxe5"
+  ],
+  "uci": [
+   "b6b8",
+   "a8b8",
+   "b1b8",
+   "h8g7",
+   "c3e5"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 206,
+  "title": "Rustam Kasimdzhanov \u2013 Andrei Volokitin, Germany 2003",
+  "fen": "6rk/p6n/3p4/2pPb2q/4N3/P2BQPp1/6K1/7R b - - 0 1",
+  "side": "b",
+  "san": [
+   "Qxh1",
+   "Kxh1",
+   "g2",
+   "Kg1",
+   "Bd4"
+  ],
+  "uci": [
+   "h5h1",
+   "g2h1",
+   "g3g2",
+   "h1g1",
+   "e5d4"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 207,
+  "title": "Rustam Kasimdzhanov \u2013 Shakhriyar Mamedyarov, Baku 2005",
+  "fen": "5rk1/p4qp1/2p4p/1p2Pn2/2pP2Q1/2P4P/P2B3K/5R2 b - - 0 1",
+  "side": "b",
+  "san": [
+   "Ne3",
+   "Bxe3"
+  ],
+  "uci": [
+   "f5e3",
+   "d2e3"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 208,
+  "title": "Sergey Karjakin \u2013 Rustam Kasimdzhanov, Tashkent 2014",
+  "fen": "1r3qbk/1p2rpp1/p1p2n1p/PnN1NP2/1P2PQ2/3P1B1P/7K/1R4R1 w - - 0 1",
+  "side": "w",
+  "san": [
+   "Ne6",
+   "fxe6",
+   "Rxg7"
+  ],
+  "uci": [
+   "c5e6",
+   "f7e6",
+   "g1g7"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 209,
+  "title": "Jan Timman \u2013 Veselin Topalov, Sarajevo 1999",
+  "fen": "4r1k1/2BR3p/8/5Rp1/4n1K1/4P1P1/1P2P2P/5r2 b - - 0 1",
+  "side": "b",
+  "san": [
+   "h5",
+   "Kxh5",
+   "Rxf5"
+  ],
+  "uci": [
+   "h7h5",
+   "g4h5",
+   "f1f5"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 210,
+  "title": "Veselin Topalov \u2013 Miguel Illescas Cordoba, Cala Galdana 1999",
+  "fen": "4rrk1/p2pB1pp/2p5/2P1R3/3QN3/Pq2n3/1P4PP/2KR4 w - - 0 1",
+  "side": "w",
+  "san": [
+   "Nf6"
+  ],
+  "uci": [
+   "e4f6"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 211,
+  "title": "Veselin Topalov \u2013 Arkadij Naiditsch, Dortmund 2005",
+  "fen": "1n3q1k/r2r3p/p3Q3/1p6/8/2P3R1/P4PPP/4R1K1 w - - 0 1",
+  "side": "w",
+  "san": [
+   "Qf6",
+   "Qxf6",
+   "Re8",
+   "Qf8",
+   "Rxf8"
+  ],
+  "uci": [
+   "e6f6",
+   "f8f6",
+   "e1e8",
+   "f6f8",
+   "e8f8"
+  ],
+  "mate": true,
+  "note": ""
+ },
+ {
+  "num": 212,
+  "title": "Gata Kamsky \u2013 Veselin Topalov, Nice (blindfold) 2009",
+  "fen": "1qr1r1k1/2b2ppp/Bpb1p3/4n3/P7/2N1BP2/1PP3PP/3RR1QK b - - 0 1",
+  "side": "b",
+  "san": [
+   "Nxf3",
+   "gxf3",
+   "Bxf3"
+  ],
+  "uci": [
+   "e5f3",
+   "g2f3",
+   "c6f3"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 213,
+  "title": "Ivan Sokolov \u2013 Magnus Carlsen, Hoogeveen 2004",
+  "fen": "2rb2k1/5pp1/2p1pn1p/2P5/1N1Pp3/4P1BP/5PP1/1R4K1 w - - 0 1",
+  "side": "w",
+  "san": [
+   "Nxc6",
+   "Rxc6",
+   "Rb8",
+   "Kh7",
+   "Rxd8"
+  ],
+  "uci": [
+   "b4c6",
+   "c8c6",
+   "b1b8",
+   "g8h7",
+   "b8d8"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 214,
+  "title": "Gata Kamsky \u2013 Magnus Carlsen, Khanty-Mansiysk (2) 2005",
+  "fen": "5r1k/q3bQpp/2B5/1P2p3/4P3/p1P5/5PPP/5RK1 w - - 0 1",
+  "side": "w",
+  "san": [
+   "b6",
+   "Rxf7",
+   "bxa7"
+  ],
+  "uci": [
+   "b5b6",
+   "f8f7",
+   "b6a7"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 215,
+  "title": "Hannes Stefansson \u2013 Magnus Carlsen, Reykjavik (blitz) 2006",
+  "fen": "2r3k1/4bpp1/4pn1p/1p6/q1r5/2BR1BP1/PQ2PPKP/3R4 b - - 0 1",
+  "side": "b",
+  "san": [
+   "Rxc3",
+   "Rxc3",
+   "Rxc3",
+   "Qxc3",
+   "Qxd1"
+  ],
+  "uci": [
+   "c4c3",
+   "d3c3",
+   "c8c3",
+   "b2c3",
+   "a4d1"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 216,
+  "title": "Sergey Erenburg \u2013 Magnus Carlsen, Reykjavik (blitz) 2006",
+  "fen": "4r1k1/5p2/p5pp/P1p2q2/3Nr3/3Q4/5PPP/1RR3K1 b - - 0 1",
+  "side": "b",
+  "san": [
+   "Re1",
+   "Rxe1",
+   "Rxe1",
+   "Rxe1",
+   "Qxd3"
+  ],
+  "uci": [
+   "e4e1",
+   "c1e1",
+   "e8e1",
+   "b1e1",
+   "f5d3"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 217,
+  "title": "Goran Todorovic \u2013 Magnus Carlsen, Internet 2006",
+  "fen": "2r3k1/5p2/p3bBp1/1p5p/4P3/1P4qP/P5P1/1B1RR2K b - - 0 1",
+  "side": "b",
+  "san": [
+   "Bxh3",
+   "gxh3",
+   "Qxh3",
+   "Kg1",
+   "Qg3",
+   "Kh1",
+   "Qf3",
+   "Kg1",
+   "Qxf6"
+  ],
+  "uci": [
+   "e6h3",
+   "g2h3",
+   "g3h3",
+   "h1g1",
+   "h3g3",
+   "g1h1",
+   "g3f3",
+   "h1g1",
+   "f3f6"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 218,
+  "title": "Magnus Carlsen \u2013 Laurent Fressinet, Cap d\u2019Agde 2006",
+  "fen": "1r5k/6pp/2p1r3/1R1p4/pn1P1q2/3Q1P2/PP3BPP/3R2K1 w - - 0 1",
+  "side": "w",
+  "san": [
+   "Qf5"
+  ],
+  "uci": [
+   "d3f5"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 219,
+  "title": "Vassily Ivanchuk \u2013 Magnus Carlsen, Monte Carlo (blindfold) 2011",
+  "fen": "r2r2k1/1bqp1ppp/ppnbpn2/8/2PNP3/P1N1BP2/1P2B1PP/2RQ1R1K w - - 0 1",
+  "side": "w",
+  "san": [
+   "Ndb5"
+  ],
+  "uci": [
+   "d4b5"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 220,
+  "title": "Fabiano Caruana \u2013 Magnus Carlsen, Shamkir 2014",
+  "fen": "2k1r3/p1pbbpp1/1p5p/2pNP3/2P3P1/1P3PBP/P5K1/3R4 w - - 0 1",
+  "side": "w",
+  "san": [
+   "Nxc7",
+   "Kxc7",
+   "e6"
+  ],
+  "uci": [
+   "d5c7",
+   "c8c7",
+   "e5e6"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 221,
+  "title": "Magnus Carlsen \u2013 Teimour Radjabov, Wijk aan Zee 2015",
+  "fen": "4r1qk/2p4n/1b3pQB/p1p5/2P1P3/1P1R3P/P5P1/6K1 w - - 0 1",
+  "side": "w",
+  "san": [
+   "Bg7",
+   "Qxg7",
+   "Qxe8"
+  ],
+  "uci": [
+   "h6g7",
+   "g8g7",
+   "g6e8"
+  ],
+  "mate": false,
+  "note": ""
+ },
+ {
+  "num": 222,
+  "title": "Magnus Carlsen \u2013 Sergey Karjakin, New York (rapid 4) 2016",
+  "fen": "2R5/4bppk/1p1p4/5R1P/4PQ2/5P2/r4q1P/7K w - - 0 1",
+  "side": "w",
+  "san": [
+   "Qh6"
+  ],
+  "uci": [
+   "f4h6"
+  ],
+  "mate": false,
+  "note": ""
+ }
+]
