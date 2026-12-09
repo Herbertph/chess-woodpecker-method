@@ -61,7 +61,7 @@ const SHELL = `
         <div id="board" class="board" role="group" aria-label="Chess board"></div>
       </div>
       <p id="status" class="status" role="status"></p>
-      <p id="note" class="note" hidden></p>
+      <p id="note" class="note" lang="pt-BR" hidden></p>
       <p id="feedback" class="feedback" aria-live="polite"></p>
       <div id="promotion" class="promotion" hidden></div>
       <div class="controls">
@@ -150,6 +150,7 @@ let wrongTimer = null
 let dragFrom = null
 let ignoreClickUntil = 0
 let tickCount = 0
+let boardFocus = null
 
 function $(id) {
   return document.getElementById(id)
@@ -238,6 +239,7 @@ function openExercise(num, { keepOrientation = false } = {}) {
   wrongSquare = null
   animateSquare = null
   busy = false
+  boardFocus = null
   feedback =
     !isNoSolutionExercise(next) && entry.solvedInCycle
       ? { tone: 'success', text: 'Solved in this cycle.' }
@@ -278,6 +280,10 @@ function renderStage() {
   const targets = selected ? legalTargets(exercise, moves, selected) : []
   const solved = entry.solvedInCycle
   const interactive = !busy && !solved && !isNoSolutionExercise(exercise)
+  // The board is rebuilt on every render, so remember where keyboard focus was.
+  const focused = document.activeElement
+  const hadBoardFocus = els.board.contains(focused)
+  const previousSquare = hadBoardFocus ? focused.dataset.square : null
 
   renderBoard(els.board, {
     fen,
@@ -290,8 +296,14 @@ function renderStage() {
     wrongSquare,
     animateSquare,
     interactive,
+    focusSquare: selected ?? previousSquare ?? boardFocus,
   })
   els.board.setAttribute('aria-busy', String(busy))
+
+  if (hadBoardFocus) {
+    const wanted = selected ?? previousSquare ?? boardFocus
+    els.board.querySelector(`[data-square="${wanted}"]`)?.focus({ preventScroll: true })
+  }
 
   if (isNoSolutionExercise(exercise)) {
     els.note.textContent = exercise.note
@@ -303,7 +315,7 @@ function renderStage() {
   if (solved) {
     els.status.textContent = 'Solved in this cycle. Continue with Next.'
   } else if (isNoSolutionExercise(exercise)) {
-    els.status.textContent = 'Known book error: this diagram has no solution in the trainer.'
+    els.status.textContent = 'No board solution · mark as read to finish.'
   } else if (busy) {
     els.status.textContent = 'Playing the line…'
   } else {
@@ -435,6 +447,7 @@ function showPromotionPicker(from, to, options) {
         els.promotion.hidden = true
         els.promotion.replaceChildren()
         commitMove(from, to, promotion)
+        els.board.querySelector(`[data-square="${to}"]`)?.focus({ preventScroll: true })
       },
       { once: true },
     )
@@ -443,6 +456,7 @@ function showPromotionPicker(from, to, options) {
   els.promotion.hidden = false
   selected = null
   renderStage()
+  els.promotion.querySelector('button')?.focus()
 }
 
 async function commitMove(from, to, promotion = null) {
@@ -519,6 +533,7 @@ function handleSquare(square) {
 }
 
 function tryMove(from, to) {
+  if (!exercise || busy || entry.solvedInCycle || isNoSolutionExercise(exercise)) return
   const options = legalTargets(exercise, moves, from).filter((target) => target.to === to)
   if (options.length === 0) {
     selected = null
@@ -694,6 +709,26 @@ function handleBoardClick(event) {
   handleSquare(square.dataset.square)
 }
 
+/** Arrow keys move between squares (reading order matches the drawn grid). */
+function handleBoardKeydown(event) {
+  const square = event.target.closest('[data-square]')
+  if (!square) return
+  const delta = { ArrowUp: -8, ArrowDown: 8, ArrowLeft: -1, ArrowRight: 1 }[event.key]
+  if (!delta) return
+  const buttons = [...els.board.querySelectorAll('[data-square]')]
+  const index = buttons.indexOf(square)
+  const nextIndex = index + delta
+  if (index < 0 || nextIndex < 0 || nextIndex >= buttons.length) return
+  if (delta === -1 && index % 8 === 0) return
+  if (delta === 1 && index % 8 === 7) return
+  event.preventDefault()
+  const next = buttons[nextIndex]
+  square.tabIndex = -1
+  next.tabIndex = 0
+  boardFocus = next.dataset.square
+  next.focus({ preventScroll: true })
+}
+
 function handlePointerDown(event) {
   const square = event.target.closest('[data-square]')
   dragFrom = square ? square.dataset.square : null
@@ -738,6 +773,11 @@ function registerServiceWorker() {
 
 function bindEvents() {
   els.board.addEventListener('click', handleBoardClick)
+  els.board.addEventListener('keydown', handleBoardKeydown)
+  els.board.addEventListener('focusin', (event) => {
+    const square = event.target.closest('[data-square]')
+    if (square) boardFocus = square.dataset.square
+  })
   els.board.addEventListener('pointerdown', handlePointerDown)
   els.board.addEventListener('pointerup', handlePointerUp)
   $('flip').addEventListener('click', flip)
@@ -771,10 +811,12 @@ function bindEvents() {
   $('clear-progress').addEventListener('click', () => {
     $('clear-confirm').hidden = false
     $('clear-progress').hidden = true
+    $('clear-cancel').focus()
   })
   $('clear-cancel').addEventListener('click', () => {
     $('clear-confirm').hidden = true
     $('clear-progress').hidden = false
+    $('clear-progress').focus()
   })
   $('clear-confirm-yes').addEventListener('click', () => {
     state = clearState(window.localStorage)
