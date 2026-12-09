@@ -1,4 +1,4 @@
-import { TOTAL, isValidNum } from './exercises.js'
+import { TOTAL, getExercise, isValidNum } from './exercises.js'
 
 export const STORAGE_KEY = 'woodpecker-trainer/v1'
 export const VERSION = 1
@@ -59,7 +59,14 @@ function sanitizeOpen(open) {
   return { moves: [...open.moves], elapsedMs: open.elapsedMs }
 }
 
-function sanitizeEntry(value) {
+/** A saved move list is valid only as a prefix of the exercise line (a reply may be missing). */
+function isSolutionPrefix(num, moves) {
+  const exercise = getExercise(num)
+  if (!exercise || moves.length > exercise.uci.length) return false
+  return moves.every((move, index) => move === exercise.uci[index])
+}
+
+function sanitizeEntry(value, num) {
   if (!isObject(value)) return null
   const flags = ['solvedInCycle', 'solvedClean', 'usedHint', 'usedSolution']
   for (const flag of flags) {
@@ -68,6 +75,7 @@ function sanitizeEntry(value) {
   if (!isCount(value.errors) || !isCount(value.timeMs)) return null
   const open = sanitizeOpen(value.open)
   if (open === undefined) return null
+  if (open && !isSolutionPrefix(num, open.moves)) return null
   return {
     solvedInCycle: value.solvedInCycle,
     solvedClean: value.solvedClean,
@@ -118,7 +126,7 @@ export function normalizeState(value) {
   const exercises = {}
   for (const [key, rawEntry] of Object.entries(value.exercises)) {
     if (!isValidNum(key)) return null
-    const entry = sanitizeEntry(rawEntry)
+    const entry = sanitizeEntry(rawEntry, Number(key))
     if (!entry) return null
     exercises[String(Number(key))] = entry
   }

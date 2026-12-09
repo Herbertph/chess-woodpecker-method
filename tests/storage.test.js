@@ -140,6 +140,22 @@ describe('storage', () => {
     expect(normalizeState(other)).toBeNull()
   })
 
+  it('accepts only in-progress move lists that are a prefix of the solution (AC-13)', () => {
+    const bad = createState(NOW)
+    bad.exercises['1'] = { ...createExerciseEntryForTest(), open: { moves: ['a1a8'], elapsedMs: 0 } }
+    expect(normalizeState(bad)).toBeNull()
+    expect(importBackup(JSON.stringify(bad)).ok).toBe(false)
+
+    storage.setItem(STORAGE_KEY, JSON.stringify(bad))
+    expect(loadState(storage, NOW)).toEqual(createState(NOW))
+
+    const good = createState(NOW)
+    good.exercises['1'] = { ...createExerciseEntryForTest(), open: { moves: ['h8h2'], elapsedMs: 500 } }
+    const result = importBackup(JSON.stringify(good))
+    expect(result.ok).toBe(true)
+    expect(result.state.exercises['1'].open).toEqual({ moves: ['h8h2'], elapsedMs: 500 })
+  })
+
   it('encodes and decodes unicode backup codes', () => {
     const state = seededState()
     state.exercises['1'].open = { moves: [], elapsedMs: 0 }
