@@ -1,6 +1,7 @@
 import { TOTAL, getExercise, isValidNum } from './exercises.js'
 
 export const STORAGE_KEY = 'woodpecker-trainer/v1'
+export const QUARANTINE_KEY = 'woodpecker-trainer/quarantine'
 export const VERSION = 1
 export const BACKUP_APP = 'woodpecker-trainer'
 
@@ -66,7 +67,7 @@ function isSolutionPrefix(num, moves) {
   return moves.every((move, index) => move === exercise.uci[index])
 }
 
-function sanitizeEntry(value, num) {
+function sanitizeEntry(value, num, { allowStaleOpen = false } = {}) {
   if (!isObject(value)) return null
   const flags = ['solvedInCycle', 'solvedClean', 'usedHint', 'usedSolution']
   for (const flag of flags) {
@@ -75,7 +76,7 @@ function sanitizeEntry(value, num) {
   if (!isCount(value.errors) || !isCount(value.timeMs)) return null
   const open = sanitizeOpen(value.open)
   if (open === undefined) return null
-  if (open && !isSolutionPrefix(num, open.moves)) return null
+  if (open && !isSolutionPrefix(num, open.moves) && !allowStaleOpen) return null
   return {
     solvedInCycle: value.solvedInCycle,
     solvedClean: value.solvedClean,
@@ -92,6 +93,10 @@ function sanitizeEntry(value, num) {
  * Returns a clean copy, or null when the shape is not a trainer state.
  */
 export function normalizeState(value) {
+  return normalizeStateValue(value)
+}
+
+function normalizeStateValue(value, options = {}) {
   if (!isObject(value)) return null
   if (value.version !== VERSION) return null
 
@@ -126,7 +131,7 @@ export function normalizeState(value) {
   const exercises = {}
   for (const [key, rawEntry] of Object.entries(value.exercises)) {
     if (!isValidNum(key)) return null
-    const entry = sanitizeEntry(rawEntry, Number(key))
+    const entry = sanitizeEntry(rawEntry, Number(key), options)
     if (!entry) return null
     exercises[String(Number(key))] = entry
   }
@@ -141,7 +146,35 @@ export function normalizeState(value) {
   }
 }
 
-/** Load state from a Storage-like object; malformed data never throws, it starts fresh. */
+/**
+ * Reset only the in-progress move sequences that no longer fit the current
+ * solution (a dataset update). Everything else in the state is kept.
+ * Returns true when at least one sequence was reset.
+ */
+export function resetStaleSessions(state) {
+  let reset = false
+  for (const [key, entry] of Object.entries(state.exercises)) {
+    if (entry.open && !isSolutionPrefix(Number(key), entry.open.moves)) {
+      entry.open = { moves: [], elapsedMs: entry.open.elapsedMs }
+      reset = true
+    }
+  }
+  return reset
+}
+
+function quarantine(storage, raw) {
+  try {
+    storage.setItem(QUARANTINE_KEY, raw)
+  } catch {
+    // Quarantine is best effort; never block loading progress on it.
+  }
+}
+
+/**
+ * Load state from a Storage-like object. Malformed data never throws; it starts
+ * fresh. A stored sequence that no longer matches the dataset is reset, and the
+ * previous raw state is quarantined before anything is changed (FR-10, AC-17).
+ */
 export function loadState(storage, now = new Date()) {
   let raw = null
   try {
@@ -150,11 +183,26 @@ export function loadState(storage, now = new Date()) {
     return createState(now)
   }
   if (!raw) return createState(now)
+
+  let parsed
   try {
-    return normalizeState(JSON.parse(raw)) ?? createState(now)
+    parsed = JSON.parse(raw)
   } catch {
+    quarantine(storage, raw)
     return createState(now)
   }
+
+  const clean = normalizeState(parsed)
+  if (clean) return clean
+
+  const repaired = normalizeStateValue(parsed, { allowStaleOpen: true })
+  if (!repaired) {
+    quarantine(storage, raw)
+    return createState(now)
+  }
+
+  if (resetStaleSessions(repaired)) quarantine(storage, raw)
+  return repaired
 }
 
 /** Save synchronously. Returns false when storage rejects the write (quota, private mode). */
