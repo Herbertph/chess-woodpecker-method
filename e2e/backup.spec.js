@@ -35,6 +35,8 @@ async function clearProgress(page) {
 test('TC-6 (AC-6): backup download and restore from file and from base64 code round-trip', async ({
   page,
 }) => {
+  // Two download/restore round-trips are the heaviest UI flow; give them room under load (#10).
+  test.slow()
   await gotoTrainer(page)
   await playExerciseOneLine(page)
   await expect(statSolved(page)).toHaveText('1 / 222')
@@ -175,6 +177,8 @@ test('TC-29 (AC-13): a shape-valid backup with an illegal in-progress move is re
 test('TC-30 (AC-6): a mid-sequence backup restores the played moves and the error count', async ({
   page,
 }) => {
+  // Download + restore is slow under parallel load; give it room (#10).
+  test.slow()
   await gotoTrainer(page)
   await playMove(page, 'h8', 'h2')
   await expect(status(page)).toContainText('Black to move')

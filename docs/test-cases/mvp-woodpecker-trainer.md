@@ -23,6 +23,7 @@ Branch: `feature/mvp-woodpecker-trainer`
 | AC-14 Jump navigation | TC-15, TC-16 |
 | AC-15 Orientation | TC-17 |
 | AC-16 Offline after load | TC-18 |
+| AC-17 Dataset update keeps progress | TC-32, TC-33, TC-34 |
 | FR-1 Drag input / promotion | TC-26, TC-28 |
 | FR-5 Daily quota | TC-25 |
 | FR-7 Keyboard use of the board | TC-19 |
@@ -444,6 +445,48 @@ Branch: `feature/mvp-woodpecker-trainer`
 - **Automated by:** `e2e/play.spec.js` › `TC-31 (AC-7): orientation stays pinned to the exercise start through every ply`
 - **Status:** Pass (retested in `cf4c68b`; #6 verified fixed)
 
+### TC-32: A dataset update keeps all progress and resets only the stale sequence
+- **Acceptance criterion:** AC-17
+- **Priority:** high
+- **Type:** functional / data migration
+- **Preconditions:** stored state from the previous dataset: cycle 2, orientation black, exercise 2 solved, one history entry, and exercise 14 in progress on the old line (`d8d3`, `f1g2`, `h4e1`) with 2 errors, 15 s, hint used and 4.2 s in the open sequence
+- **Test data:** the state above, loaded with the corrected dataset
+- **Steps:**
+  1. Open the app with the stored state.
+  2. Inspect the board, header, stored state and quarantine key.
+  3. Try an invalid base64 restore.
+  4. Play the first move of the corrected line (`d8d3`).
+- **Expected result:** the app opens exercise 14 at its start FEN with 2 errors and `1 / 222` solved; the quarantine key holds the exact raw previous state; exercise 14's open sequence is `[]` with its elapsed time kept; every other field (solved mark on 2, cycle, history, orientation, current) is unchanged; the invalid restore still errors without touching state or quarantine; the repaired session plays against the corrected line.
+- **Automated by:** `e2e/dataset-update.spec.js` › `TC-32 (AC-17): a dataset update keeps progress and resets only the stale sequence`
+- **Status:** Pass
+
+### TC-33: A valid mid-sequence session is kept and nothing is quarantined
+- **Acceptance criterion:** AC-17
+- **Priority:** high
+- **Type:** functional
+- **Preconditions:** stored exercise 14 with `open.moves: ["d8d3","f1g2"]` (a prefix shared by the old and corrected lines)
+- **Test data:** as above
+- **Steps:**
+  1. Open the app.
+  2. Read the stored state and the quarantine key.
+- **Expected result:** the two played moves are still there and the quarantine key is null (nothing was changed, so nothing is quarantined).
+- **Automated by:** `e2e/dataset-update.spec.js` › `TC-33 (AC-17): a valid mid-sequence session is kept as-is and nothing is quarantined`
+- **Status:** Pass
+
+### TC-34: A shape-valid backup with a stale sequence is rejected by strict import
+- **Acceptance criterion:** AC-17 (last clause) / AC-13
+- **Priority:** high
+- **Type:** negative / security
+- **Preconditions:** clean app with one error recorded on exercise 1
+- **Test data:** a backup payload whose state is valid but stores exercise 14's obsolete line (`d8d3`, `f1g2`, `h4e1`) as `open.moves`
+- **Steps:**
+  1. Record the current state.
+  2. Restore the crafted backup from a file.
+  3. Close Settings and check the error count.
+- **Expected result:** the import is rejected with "That is not a Woodpecker trainer backup.", the stored state (ignoring live elapsed time) is unchanged, no quarantine is created, and the error count is still 1. Imported backups keep the strict all-or-nothing validation; only local loads repair stale sequences.
+- **Automated by:** `e2e/dataset-update.spec.js` › `TC-34 (AC-17): importing a shape-valid backup with a stale sequence is rejected untouched`
+- **Status:** Pass
+
 ---
 
 ## Not covered
@@ -455,3 +498,4 @@ Branch: `feature/mvp-woodpecker-trainer`
 - **Settings dialog touch targets:** TC-24 measures the main screen; the dialog controls (file picker, code textareas) are measured at WCAG AA (≥24 px) but not at the stricter 44 px target.
 - **Full-length `open.moves` with `solvedInCycle: false`:** a crafted backup whose open move list is the complete solution is still accepted and leaves the exercise impossible to finish; tracked as the minor issue #3. The acceptance suite does not automate this state because it is outside the ACs.
 - **Manual orientation across a cycle rollover:** a manual flip on the last exercise of a cycle can survive into the next cycle's first exercise; tracked as the minor issue #7. TC-17 covers the normal "open another exercise with the other side" path, not the rollover path.
+- **Clear progress after a quarantine:** an explicit clear leaves the quarantine copy behind; tracked as the minor issue #9. It is outside the AC-17 repair path, so it is not automated in the acceptance suite.

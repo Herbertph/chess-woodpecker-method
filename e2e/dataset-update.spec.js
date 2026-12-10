@@ -1,9 +1,11 @@
+import { writeFileSync } from 'node:fs'
 import { expect, test } from '@playwright/test'
 import { exercise } from './data.js'
 import {
   board,
   exerciseEntry,
   exerciseNum,
+  gotoTrainer,
   openSettings,
   playMove,
   readState,
@@ -24,7 +26,7 @@ function stableState(state) {
   return copy
 }
 
-test('AC-17: a dataset update keeps progress and resets only the stale sequence', async ({
+test('TC-32 (AC-17): a dataset update keeps progress and resets only the stale sequence', async ({
   page,
 }) => {
   // Exercise 14 was corrected: the old line was d8d3, f1g2, h4e1; the new one is
@@ -93,7 +95,7 @@ test('AC-17: a dataset update keeps progress and resets only the stale sequence'
   await expect(status(page)).toContainText('Black to move')
 })
 
-test('AC-17: a valid mid-sequence session is kept as-is and nothing is quarantined', async ({
+test('TC-33 (AC-17): a valid mid-sequence session is kept as-is and nothing is quarantined', async ({
   page,
 }) => {
   // Exercise 14's new line shares its first two moves with the old one.
@@ -111,4 +113,37 @@ test('AC-17: a valid mid-sequence session is kept as-is and nothing is quarantin
   const state = await readState(page)
   expect(state.exercises['14'].open.moves).toEqual(['d8d3', 'f1g2'])
   expect(await page.evaluate((key) => localStorage.getItem(key), QUARANTINE_KEY)).toBeNull()
+})
+
+test('TC-34 (AC-17): importing a shape-valid backup with a stale sequence is rejected untouched', async ({
+  page,
+}) => {
+  await gotoTrainer(page)
+  await playMove(page, 'a8', 'a7')
+  await expect(statErrors(page)).toHaveText('1')
+  const before = await readState(page)
+
+  // Same stale exercise-14 line as TC-32, but this time as an imported backup:
+  // imports keep the strict all-or-nothing validation, so it must be refused.
+  const stale = seedState({
+    current: 14,
+    exercises: {
+      14: exerciseEntry({ open: { moves: ['d8d3', 'f1g2', 'h4e1'], elapsedMs: 4200 } }),
+    },
+  })
+  const backupPath = test.info().outputPath('stale-solution-backup.json')
+  writeFileSync(
+    backupPath,
+    JSON.stringify({ app: 'woodpecker-trainer', version: 1, state: stale }),
+    'utf8',
+  )
+
+  await openSettings(page)
+  await page.locator('#restore-file').setInputFiles(backupPath)
+  await expect(page.locator('#restore-message')).toHaveText(/not a woodpecker trainer backup/i)
+  expect(stableState(await readState(page))).toEqual(stableState(before))
+  expect(await page.evaluate((key) => localStorage.getItem(key), QUARANTINE_KEY)).toBeNull()
+
+  await page.getByRole('button', { name: 'Close settings' }).click()
+  await expect(statErrors(page)).toHaveText('1')
 })
