@@ -15,7 +15,7 @@ import {
   sanForMove,
   uciToMove,
 } from '../src/engine/solve-state.js'
-import { getExercise } from '../src/engine/exercises.js'
+import { EXERCISES, getExercise } from '../src/engine/exercises.js'
 
 const exercise1 = getExercise(1) // black to move: Rxh2+ Kxh2 Rh8#
 const exercise11 = getExercise(11) // no solution
@@ -78,11 +78,23 @@ describe('solve-state', () => {
   })
 
   it('also reports a closing opponent reply when the line ends on it', () => {
-    const exercise22 = getExercise(22)
-    const step = applyUserMove(exercise22, ['f3e5', 'd7d5'], 'd1', 'h5')
-    expect(step.reply).toEqual({ from: 'g7', to: 'g6' })
-    expect(step.moves).toHaveLength(3)
-    expect(isComplete(exercise22, [...step.moves, step.replyUci])).toBe(true)
+    // Dataset-independent: pick any even-length line, whose last move is the reply.
+    const evenExercise = EXERCISES.find((item) => item.uci.length > 0 && item.uci.length % 2 === 0)
+    const played = evenExercise.uci.slice(0, -2)
+    const lastUserMove = evenExercise.uci.at(-2)
+    const closingReply = evenExercise.uci.at(-1)
+    const promotion = lastUserMove.length > 4 ? lastUserMove[4] : null
+
+    const step = applyUserMove(
+      evenExercise,
+      played,
+      lastUserMove.slice(0, 2),
+      lastUserMove.slice(2, 4),
+      promotion,
+    )
+    expect(step.replyUci).toBe(closingReply)
+    expect(step.moves).toHaveLength(evenExercise.uci.length - 1)
+    expect(isComplete(evenExercise, [...step.moves, step.replyUci])).toBe(true)
   })
 
   it('exposes the next expected move and its SAN for hints', () => {

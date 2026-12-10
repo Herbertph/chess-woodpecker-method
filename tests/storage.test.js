@@ -1,6 +1,7 @@
 import { beforeEach, describe, expect, it } from 'vitest'
 import {
   BACKUP_APP,
+  QUARANTINE_KEY,
   STORAGE_KEY,
   VERSION,
   createState,
@@ -140,20 +141,52 @@ describe('storage', () => {
     expect(normalizeState(other)).toBeNull()
   })
 
-  it('accepts only in-progress move lists that are a prefix of the solution (AC-13)', () => {
+  it('accepts only in-progress move lists that are a prefix of the solution (AC-13, AC-17)', () => {
     const bad = createState(NOW)
     bad.exercises['1'] = { ...createExerciseEntryForTest(), open: { moves: ['a1a8'], elapsedMs: 0 } }
     expect(normalizeState(bad)).toBeNull()
     expect(importBackup(JSON.stringify(bad)).ok).toBe(false)
-
-    storage.setItem(STORAGE_KEY, JSON.stringify(bad))
-    expect(loadState(storage, NOW)).toEqual(createState(NOW))
 
     const good = createState(NOW)
     good.exercises['1'] = { ...createExerciseEntryForTest(), open: { moves: ['h8h2'], elapsedMs: 500 } }
     const result = importBackup(JSON.stringify(good))
     expect(result.ok).toBe(true)
     expect(result.state.exercises['1'].open).toEqual({ moves: ['h8h2'], elapsedMs: 500 })
+  })
+
+  it('keeps all progress and resets only the stale sequence on a dataset update (AC-17)', () => {
+    const previous = seededState()
+    previous.exercises['2'] = {
+      ...previous.exercises['2'],
+      open: { moves: ['f3f8', 'd6f8', 'd5d7'], elapsedMs: 9000 },
+    }
+    const raw = JSON.stringify(previous)
+    storage.setItem(STORAGE_KEY, raw)
+
+    const loaded = loadState(storage, NOW)
+
+    expect(loaded.exercises['2']).toEqual({
+      ...previous.exercises['2'],
+      open: { moves: [], elapsedMs: 9000 },
+    })
+    expect(loaded.exercises['1']).toEqual(previous.exercises['1'])
+    expect(loaded.cycle).toEqual(previous.cycle)
+    expect(loaded.history).toEqual(previous.history)
+    expect(loaded.current).toEqual(previous.current)
+    expect(loaded.orientation).toBe('black')
+    expect(storage.getItem(QUARANTINE_KEY)).toBe(raw)
+  })
+
+  it('does not quarantine a state that loads as-is', () => {
+    saveState(storage, seededState())
+    loadState(storage, NOW)
+    expect(storage.getItem(QUARANTINE_KEY)).toBeNull()
+  })
+
+  it('quarantines a state it cannot use before starting fresh', () => {
+    storage.setItem(STORAGE_KEY, '{not json')
+    expect(loadState(storage, NOW)).toEqual(createState(NOW))
+    expect(storage.getItem(QUARANTINE_KEY)).toBe('{not json')
   })
 
   it('encodes and decodes unicode backup codes', () => {

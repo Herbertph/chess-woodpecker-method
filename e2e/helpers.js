@@ -15,14 +15,21 @@ export function exerciseEntry(overrides = {}) {
   }
 }
 
-export function seedState({ current = 1, cycle = 1, solved = [], exercises = {}, history = [] } = {}) {
+export function seedState({
+  current = 1,
+  cycle = 1,
+  solved = [],
+  exercises = {},
+  history = [],
+  orientation = 'auto',
+} = {}) {
   const state = {
     version: 1,
     cycle: { current: cycle, startedAt: new Date().toISOString() },
     exercises: { ...exercises },
     history,
     current: { num: current },
-    orientation: 'auto',
+    orientation,
   }
   for (const num of solved) {
     state.exercises[String(num)] = exerciseEntry({ solvedInCycle: true, solvedClean: true, timeMs: 1000 })
